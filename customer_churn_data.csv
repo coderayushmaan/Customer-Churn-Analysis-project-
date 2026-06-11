@@ -1,0 +1,1001 @@
+Customer_ID,Age,Gender,Location,Tenure_Months,Plan,Contract_Type,Payment_Method,Internet_Service,Monthly_Charge_INR,Total_Charge_INR,Support_Tickets,Churn,Churn_Label
+CUST-0001,58,Male,Mumbai,36,Basic,Month-to-Month,Debit Card,No Internet,275,9419.9,8,1,Yes
+CUST-0002,45,Male,Mumbai,12,Basic,Month-to-Month,Cash,No Internet,255,2858.61,8,1,Yes
+CUST-0003,46,Female,Mumbai,21,Premium,Six-Month,UPI,DSL,988,18305.9,5,1,Yes
+CUST-0004,42,Male,Pune,45,Premium,Six-Month,Credit Card,No Internet,1066,44632.93,6,1,Yes
+CUST-0005,36,Female,Kanpur,25,Premium,Month-to-Month,Credit Card,No Internet,1007,24318.05,1,0,No
+CUST-0006,24,Female,Chennai,59,Premium,Six-Month,Debit Card,DSL,1039,54032.3,4,0,No
+CUST-0007,61,Male,Kanpur,22,Premium,Annual,Debit Card,Fiber Optic,1067,21289.0,8,0,No
+CUST-0008,38,Male,Hyderabad,5,Standard,Six-Month,UPI,Fiber Optic,603,2975.72,5,1,Yes
+CUST-0009,49,Female,Jaipur,19,Standard,Month-to-Month,Debit Card,No Internet,692,12238.77,6,0,No
+CUST-0010,43,Female,Hyderabad,18,Premium,Six-Month,Credit Card,Fiber Optic,977,15351.28,2,0,No
+CUST-0011,45,Male,Kolkata,49,Premium,Six-Month,Cash,DSL,1090,52294.64,0,0,No
+CUST-0012,25,Female,Pune,15,Standard,Six-Month,Debit Card,DSL,549,8177.95,4,0,No
+CUST-0013,29,Male,Chennai,65,Premium,Month-to-Month,Debit Card,DSL,990,59903.86,8,0,No
+CUST-0014,56,Female,Jaipur,3,Basic,Six-Month,UPI,Fiber Optic,263,699.16,1,1,Yes
+CUST-0015,49,Male,Lucknow,17,Basic,Annual,Net Banking,No Internet,291,4401.64,6,0,No
+CUST-0016,52,Male,Chennai,52,Premium,Annual,UPI,DSL,1081,51587.04,3,0,No
+CUST-0017,39,Male,Kanpur,71,Basic,Annual,Debit Card,Fiber Optic,267,18126.23,0,0,No
+CUST-0018,20,Female,Delhi,66,Basic,Six-Month,Net Banking,Fiber Optic,387,22217.63,7,1,Yes
+CUST-0019,48,Female,Hyderabad,13,Basic,Annual,Net Banking,DSL,357,4231.04,0,0,No
+CUST-0020,59,Male,Mumbai,52,Premium,Six-Month,Credit Card,Fiber Optic,998,45592.26,7,0,No
+CUST-0021,29,Female,Jaipur,32,Basic,Six-Month,Cash,Fiber Optic,261,7916.21,8,0,No
+CUST-0022,23,Male,Bangalore,53,Standard,Six-Month,Debit Card,DSL,564,26146.4,0,0,No
+CUST-0023,34,Female,Chennai,55,Premium,Annual,Cash,No Internet,1073,51533.05,4,0,No
+CUST-0024,21,Male,Pune,8,Basic,Annual,Net Banking,No Internet,384,2683.75,8,1,Yes
+CUST-0025,29,Male,Kanpur,9,Premium,Month-to-Month,Net Banking,Fiber Optic,1094,8732.74,0,0,No
+CUST-0026,44,Female,Chennai,27,Premium,Annual,UPI,Fiber Optic,1016,24945.78,4,0,No
+CUST-0027,22,Male,Jaipur,13,Basic,Annual,Debit Card,No Internet,316,3573.42,5,0,No
+CUST-0028,33,Female,Chennai,21,Standard,Annual,UPI,No Internet,684,12226.26,8,0,No
+CUST-0029,60,Male,Bangalore,34,Basic,Month-to-Month,Cash,Fiber Optic,318,9647.15,3,0,No
+CUST-0030,31,Female,Lucknow,63,Standard,Month-to-Month,Credit Card,No Internet,657,40331.48,0,1,Yes
+CUST-0031,26,Female,Bangalore,57,Premium,Annual,Net Banking,No Internet,951,46985.6,2,0,No
+CUST-0032,41,Male,Kolkata,17,Basic,Six-Month,UPI,Fiber Optic,340,5095.14,3,0,No
+CUST-0033,40,Female,Kanpur,20,Basic,Month-to-Month,Debit Card,DSL,255,4472.21,5,0,No
+CUST-0034,44,Male,Chennai,21,Premium,Month-to-Month,Net Banking,Fiber Optic,1069,19830.66,7,1,Yes
+CUST-0035,32,Male,Mumbai,25,Standard,Six-Month,UPI,Fiber Optic,620,13991.41,8,0,No
+CUST-0036,52,Female,Mumbai,15,Standard,Month-to-Month,Cash,DSL,558,7250.6,6,1,Yes
+CUST-0037,38,Female,Kanpur,66,Basic,Six-Month,Cash,Fiber Optic,314,17753.38,6,1,Yes
+CUST-0038,52,Male,Pune,56,Basic,Annual,UPI,No Internet,329,17493.74,1,0,No
+CUST-0039,37,Female,Kolkata,42,Standard,Annual,UPI,No Internet,581,21443.89,6,0,No
+CUST-0040,29,Female,Kolkata,71,Basic,Six-Month,UPI,Fiber Optic,359,24669.88,5,0,No
+CUST-0041,46,Male,Lucknow,61,Premium,Month-to-Month,Credit Card,DSL,1080,62558.2,5,1,Yes
+CUST-0042,33,Female,Hyderabad,26,Basic,Month-to-Month,Credit Card,Fiber Optic,370,9059.07,1,1,Yes
+CUST-0043,58,Male,Kolkata,64,Standard,Month-to-Month,Debit Card,No Internet,550,34633.24,1,0,No
+CUST-0044,32,Male,Lucknow,60,Basic,Annual,Debit Card,Fiber Optic,365,19053.02,7,0,No
+CUST-0045,53,Female,Jaipur,65,Standard,Annual,Net Banking,Fiber Optic,670,39957.58,3,0,No
+CUST-0046,35,Female,Hyderabad,36,Standard,Month-to-Month,UPI,Fiber Optic,618,20031.59,8,1,Yes
+CUST-0047,27,Male,Kolkata,20,Premium,Month-to-Month,Credit Card,DSL,1053,18946.25,7,1,Yes
+CUST-0048,31,Female,Kolkata,3,Premium,Six-Month,Net Banking,Fiber Optic,1039,2789.07,6,0,No
+CUST-0049,44,Male,Jaipur,29,Standard,Six-Month,Net Banking,Fiber Optic,648,16920.68,6,0,No
+CUST-0050,47,Male,Kanpur,69,Basic,Six-Month,Cash,No Internet,255,15177.31,6,1,Yes
+CUST-0051,47,Male,Mumbai,34,Standard,Six-Month,Debit Card,DSL,632,19352.63,6,1,Yes
+CUST-0052,44,Female,Delhi,61,Basic,Annual,Cash,Fiber Optic,338,18218.75,1,0,No
+CUST-0053,59,Male,Mumbai,32,Basic,Month-to-Month,Cash,Fiber Optic,310,8619.82,1,0,No
+CUST-0054,31,Female,Chennai,48,Basic,Annual,Cash,No Internet,278,12899.23,2,0,No
+CUST-0055,24,Male,Chennai,49,Standard,Annual,Debit Card,Fiber Optic,611,25905.77,4,0,No
+CUST-0056,56,Male,Kanpur,6,Standard,Annual,Net Banking,No Internet,643,3319.21,5,1,Yes
+CUST-0057,44,Female,Delhi,56,Standard,Annual,Net Banking,No Internet,588,30139.76,8,0,No
+CUST-0058,35,Female,Jaipur,56,Premium,Annual,UPI,DSL,1011,55178.5,1,0,No
+CUST-0059,46,Male,Jaipur,49,Standard,Month-to-Month,Net Banking,DSL,595,26913.93,5,0,No
+CUST-0060,39,Female,Kanpur,36,Premium,Month-to-Month,Cash,Fiber Optic,970,30946.22,6,0,No
+CUST-0061,33,Female,Jaipur,58,Basic,Month-to-Month,UPI,Fiber Optic,352,19472.13,4,0,No
+CUST-0062,41,Female,Lucknow,68,Standard,Six-Month,Cash,DSL,639,41515.27,4,0,No
+CUST-0063,32,Male,Hyderabad,41,Basic,Annual,Cash,No Internet,296,10664.28,7,0,No
+CUST-0064,55,Female,Delhi,25,Standard,Month-to-Month,UPI,Fiber Optic,626,13335.71,8,1,Yes
+CUST-0065,20,Male,Lucknow,38,Premium,Month-to-Month,Net Banking,Fiber Optic,952,33864.7,7,0,No
+CUST-0066,39,Male,Mumbai,33,Standard,Month-to-Month,Credit Card,DSL,674,19152.86,0,1,Yes
+CUST-0067,54,Female,Delhi,32,Basic,Annual,Net Banking,No Internet,306,9462.54,6,0,No
+CUST-0068,46,Female,Kanpur,55,Standard,Annual,Cash,Fiber Optic,574,31321.81,3,0,No
+CUST-0069,34,Male,Bangalore,31,Basic,Annual,Credit Card,Fiber Optic,249,7034.15,7,0,No
+CUST-0070,32,Female,Chennai,59,Basic,Annual,Debit Card,DSL,399,22344.59,3,0,No
+CUST-0071,52,Male,Bangalore,35,Basic,Month-to-Month,Credit Card,Fiber Optic,327,10749.79,4,1,Yes
+CUST-0072,47,Female,Kolkata,35,Premium,Annual,Net Banking,DSL,969,31870.11,6,0,No
+CUST-0073,56,Female,Mumbai,12,Basic,Annual,Cash,No Internet,254,3047.8,4,0,No
+CUST-0074,29,Female,Lucknow,57,Standard,Month-to-Month,Cash,DSL,674,38239.67,7,1,Yes
+CUST-0075,39,Female,Delhi,21,Standard,Six-Month,Net Banking,DSL,651,13288.69,8,1,Yes
+CUST-0076,23,Female,Chennai,42,Basic,Six-Month,Cash,Fiber Optic,387,14942.24,0,0,No
+CUST-0077,41,Female,Jaipur,7,Basic,Six-Month,Cash,Fiber Optic,322,2064.03,7,1,Yes
+CUST-0078,58,Male,Bangalore,40,Premium,Month-to-Month,Cash,DSL,972,34358.45,1,0,No
+CUST-0079,25,Male,Jaipur,38,Premium,Annual,UPI,DSL,1072,40615.29,3,0,No
+CUST-0080,27,Female,Hyderabad,66,Premium,Month-to-Month,Credit Card,DSL,1055,62735.33,8,1,Yes
+CUST-0081,18,Female,Chennai,63,Basic,Six-Month,Cash,DSL,337,19105.05,8,0,No
+CUST-0082,38,Male,Hyderabad,50,Basic,Six-Month,Credit Card,DSL,370,17682.01,6,0,No
+CUST-0083,60,Male,Jaipur,5,Basic,Annual,Cash,DSL,274,1344.15,7,1,Yes
+CUST-0084,47,Male,Bangalore,53,Premium,Month-to-Month,Credit Card,DSL,1016,48505.43,6,0,No
+CUST-0085,39,Female,Pune,63,Premium,Month-to-Month,Cash,Fiber Optic,1009,60050.1,4,0,No
+CUST-0086,65,Male,Kolkata,13,Premium,Annual,Credit Card,DSL,991,12291.67,0,1,Yes
+CUST-0087,21,Female,Pune,48,Standard,Month-to-Month,Debit Card,No Internet,654,29348.04,2,1,Yes
+CUST-0088,23,Female,Kanpur,31,Standard,Annual,Debit Card,Fiber Optic,667,19553.94,7,0,No
+CUST-0089,18,Female,Chennai,70,Basic,Month-to-Month,Net Banking,DSL,399,24993.81,6,0,No
+CUST-0090,47,Female,Hyderabad,50,Standard,Month-to-Month,Debit Card,DSL,695,31408.57,4,0,No
+CUST-0091,36,Male,Kolkata,36,Basic,Annual,Credit Card,No Internet,376,13196.6,4,0,No
+CUST-0092,32,Female,Hyderabad,25,Premium,Six-Month,Debit Card,No Internet,973,23972.54,0,0,No
+CUST-0093,46,Male,Kanpur,47,Premium,Month-to-Month,Credit Card,DSL,1032,46666.77,2,0,No
+CUST-0094,52,Female,Lucknow,65,Standard,Month-to-Month,UPI,DSL,624,39018.07,5,0,No
+CUST-0095,47,Male,Bangalore,29,Premium,Annual,Net Banking,No Internet,1042,26094.62,6,1,Yes
+CUST-0096,52,Male,Jaipur,48,Premium,Annual,UPI,No Internet,1046,48870.59,5,0,No
+CUST-0097,32,Female,Mumbai,72,Standard,Annual,Debit Card,No Internet,565,38455.23,7,0,No
+CUST-0098,37,Female,Delhi,18,Basic,Month-to-Month,UPI,DSL,278,4326.35,8,1,Yes
+CUST-0099,47,Female,Lucknow,54,Premium,Annual,Debit Card,DSL,974,51283.94,6,0,No
+CUST-0100,35,Male,Pune,28,Standard,Six-Month,Debit Card,DSL,574,16026.02,5,0,No
+CUST-0101,59,Female,Mumbai,51,Standard,Month-to-Month,Credit Card,DSL,572,27696.34,0,1,Yes
+CUST-0102,39,Male,Bangalore,27,Basic,Annual,Debit Card,No Internet,304,7977.83,3,0,No
+CUST-0103,27,Male,Chennai,19,Basic,Annual,UPI,Fiber Optic,277,4995.42,0,0,No
+CUST-0104,40,Male,Kanpur,42,Basic,Month-to-Month,UPI,Fiber Optic,281,11344.76,8,1,Yes
+CUST-0105,22,Female,Jaipur,47,Premium,Annual,Credit Card,DSL,1077,44708.34,0,0,No
+CUST-0106,60,Female,Jaipur,4,Basic,Six-Month,Net Banking,DSL,276,1019.59,7,1,Yes
+CUST-0107,23,Female,Kanpur,19,Basic,Month-to-Month,UPI,No Internet,398,7049.7,5,1,Yes
+CUST-0108,56,Female,Jaipur,65,Premium,Six-Month,Credit Card,No Internet,978,62166.31,8,0,No
+CUST-0109,31,Female,Jaipur,30,Standard,Six-Month,Net Banking,DSL,655,18853.03,5,0,No
+CUST-0110,60,Female,Pune,20,Premium,Six-Month,Credit Card,Fiber Optic,970,16761.3,1,0,No
+CUST-0111,41,Male,Lucknow,8,Premium,Annual,Cash,DSL,980,7147.11,6,0,No
+CUST-0112,64,Male,Chennai,40,Standard,Month-to-Month,Cash,No Internet,603,21061.81,7,1,Yes
+CUST-0113,24,Female,Lucknow,48,Basic,Six-Month,Cash,Fiber Optic,358,16784.87,8,1,Yes
+CUST-0114,60,Female,Mumbai,24,Standard,Annual,UPI,DSL,638,13029.22,2,0,No
+CUST-0115,43,Male,Bangalore,4,Basic,Annual,Cash,Fiber Optic,345,1259.91,5,1,Yes
+CUST-0116,37,Female,Kanpur,11,Basic,Month-to-Month,Debit Card,No Internet,261,2730.59,4,1,Yes
+CUST-0117,45,Female,Kanpur,57,Standard,Six-Month,Debit Card,No Internet,578,29709.91,1,0,No
+CUST-0118,61,Female,Lucknow,40,Basic,Month-to-Month,Net Banking,No Internet,263,8954.13,4,0,No
+CUST-0119,26,Female,Chennai,42,Basic,Month-to-Month,Net Banking,No Internet,359,13213.67,6,1,Yes
+CUST-0120,32,Female,Delhi,51,Premium,Month-to-Month,Net Banking,Fiber Optic,1066,53723.09,5,0,No
+CUST-0121,54,Female,Kolkata,38,Basic,Six-Month,Credit Card,DSL,292,10765.32,7,0,No
+CUST-0122,41,Male,Kolkata,14,Basic,Six-Month,Cash,DSL,383,4620.96,4,0,No
+CUST-0123,32,Female,Bangalore,10,Premium,Annual,Credit Card,No Internet,1079,9485.33,5,0,No
+CUST-0124,59,Male,Hyderabad,14,Basic,Six-Month,Debit Card,Fiber Optic,288,3886.98,1,1,Yes
+CUST-0125,58,Female,Jaipur,58,Premium,Annual,Cash,DSL,1029,52081.12,1,0,No
+CUST-0126,58,Female,Chennai,8,Standard,Annual,Credit Card,DSL,667,4897.31,0,0,No
+CUST-0127,36,Male,Delhi,65,Standard,Six-Month,Cash,No Internet,559,33335.91,3,0,No
+CUST-0128,48,Male,Mumbai,58,Basic,Six-Month,Credit Card,No Internet,293,14544.68,7,0,No
+CUST-0129,51,Male,Pune,48,Standard,Six-Month,Net Banking,DSL,562,26123.13,5,1,Yes
+CUST-0130,24,Female,Chennai,33,Premium,Annual,Cash,Fiber Optic,1034,29420.85,2,0,No
+CUST-0131,37,Female,Bangalore,11,Standard,Annual,Net Banking,No Internet,633,6767.88,8,1,Yes
+CUST-0132,60,Female,Lucknow,47,Basic,Six-Month,UPI,Fiber Optic,303,12834.84,7,1,Yes
+CUST-0133,26,Male,Delhi,38,Basic,Annual,Cash,No Internet,383,12453.31,5,0,No
+CUST-0134,57,Male,Kanpur,49,Basic,Month-to-Month,Debit Card,No Internet,291,13662.65,0,1,Yes
+CUST-0135,61,Male,Jaipur,37,Premium,Six-Month,Debit Card,No Internet,1010,33499.22,7,0,No
+CUST-0136,30,Female,Kanpur,57,Standard,Six-Month,Net Banking,No Internet,684,35588.21,2,0,No
+CUST-0137,56,Male,Chennai,7,Premium,Six-Month,UPI,No Internet,975,6529.55,8,0,No
+CUST-0138,36,Male,Bangalore,35,Standard,Annual,Debit Card,DSL,572,19859.08,3,0,No
+CUST-0139,40,Male,Kolkata,7,Standard,Annual,UPI,Fiber Optic,647,4525.28,5,0,No
+CUST-0140,38,Male,Pune,19,Basic,Month-to-Month,UPI,DSL,284,5200.81,7,1,Yes
+CUST-0141,18,Male,Mumbai,33,Basic,Month-to-Month,Cash,No Internet,384,11575.72,4,1,Yes
+CUST-0142,25,Male,Hyderabad,54,Premium,Annual,Net Banking,Fiber Optic,977,51465.6,7,0,No
+CUST-0143,19,Male,Bangalore,38,Standard,Month-to-Month,Cash,DSL,610,21687.2,2,0,No
+CUST-0144,23,Female,Delhi,68,Premium,Annual,Cash,No Internet,954,58940.63,7,1,Yes
+CUST-0145,42,Female,Chennai,3,Standard,Month-to-Month,UPI,Fiber Optic,575,1665.88,5,1,Yes
+CUST-0146,40,Female,Bangalore,60,Premium,Six-Month,Debit Card,Fiber Optic,965,55433.85,7,1,Yes
+CUST-0147,30,Male,Hyderabad,6,Standard,Six-Month,Cash,DSL,688,3801.93,0,0,No
+CUST-0148,30,Female,Pune,7,Premium,Six-Month,UPI,Fiber Optic,1043,6684.38,6,0,No
+CUST-0149,42,Female,Bangalore,64,Premium,Six-Month,UPI,No Internet,1017,63146.57,6,1,Yes
+CUST-0150,56,Male,Lucknow,38,Standard,Month-to-Month,Credit Card,DSL,624,21245.34,6,1,Yes
+CUST-0151,46,Female,Jaipur,6,Premium,Six-Month,Cash,DSL,1019,5783.36,0,0,No
+CUST-0152,58,Female,Pune,66,Premium,Annual,Debit Card,Fiber Optic,985,63534.3,7,1,Yes
+CUST-0153,22,Male,Pune,47,Standard,Annual,Credit Card,No Internet,588,26305.58,5,0,No
+CUST-0154,22,Male,Lucknow,47,Standard,Six-Month,UPI,Fiber Optic,578,23196.69,2,0,No
+CUST-0155,42,Male,Chennai,34,Premium,Six-Month,Debit Card,No Internet,1022,33152.97,7,1,Yes
+CUST-0156,26,Male,Jaipur,23,Premium,Six-Month,Credit Card,No Internet,1030,22509.67,1,0,No
+CUST-0157,36,Female,Bangalore,23,Standard,Annual,Debit Card,Fiber Optic,600,13369.58,3,0,No
+CUST-0158,19,Female,Lucknow,48,Standard,Annual,Debit Card,No Internet,571,23567.1,6,0,No
+CUST-0159,64,Female,Lucknow,53,Standard,Annual,Credit Card,Fiber Optic,630,31598.65,7,0,No
+CUST-0160,51,Female,Bangalore,71,Premium,Annual,Debit Card,Fiber Optic,1059,69582.12,0,0,No
+CUST-0161,51,Male,Chennai,22,Basic,Six-Month,Debit Card,DSL,381,8249.89,1,0,No
+CUST-0162,58,Female,Bangalore,39,Premium,Annual,Credit Card,No Internet,992,36319.18,2,0,No
+CUST-0163,57,Female,Kanpur,6,Basic,Month-to-Month,Credit Card,No Internet,396,2113.92,3,0,No
+CUST-0164,44,Male,Jaipur,70,Standard,Annual,UPI,DSL,611,41516.98,6,0,No
+CUST-0165,22,Male,Bangalore,57,Standard,Six-Month,Net Banking,Fiber Optic,636,34113.1,5,0,No
+CUST-0166,38,Female,Kolkata,17,Standard,Annual,Cash,Fiber Optic,630,9491.85,1,0,No
+CUST-0167,33,Male,Delhi,7,Standard,Six-Month,Cash,DSL,612,4260.02,2,0,No
+CUST-0168,54,Female,Hyderabad,21,Standard,Annual,Net Banking,DSL,627,12174.28,1,0,No
+CUST-0169,50,Female,Hyderabad,28,Premium,Six-Month,Credit Card,Fiber Optic,1021,26422.01,7,0,No
+CUST-0170,18,Male,Kolkata,18,Standard,Annual,UPI,DSL,642,9901.02,0,0,No
+CUST-0171,30,Female,Lucknow,37,Basic,Six-Month,Cash,DSL,389,12837.95,1,0,No
+CUST-0172,24,Female,Pune,44,Premium,Six-Month,Debit Card,Fiber Optic,1079,43213.04,0,1,Yes
+CUST-0173,26,Female,Jaipur,67,Standard,Month-to-Month,Cash,No Internet,584,35183.7,5,1,Yes
+CUST-0174,57,Female,Kanpur,44,Premium,Annual,Cash,DSL,1093,43040.83,0,0,No
+CUST-0175,61,Male,Kolkata,40,Premium,Annual,Credit Card,No Internet,1070,38084.71,3,0,No
+CUST-0176,55,Female,Bangalore,68,Premium,Annual,Cash,DSL,986,65254.41,3,1,Yes
+CUST-0177,62,Male,Hyderabad,3,Standard,Six-Month,Net Banking,Fiber Optic,654,1870.91,6,1,Yes
+CUST-0178,57,Female,Mumbai,18,Premium,Month-to-Month,Cash,DSL,1071,17905.82,5,0,No
+CUST-0179,47,Female,Lucknow,46,Premium,Annual,UPI,No Internet,1072,43337.34,3,0,No
+CUST-0180,37,Male,Chennai,37,Premium,Month-to-Month,Net Banking,DSL,1071,35756.25,4,0,No
+CUST-0181,54,Female,Kolkata,45,Basic,Six-Month,Credit Card,DSL,269,10918.16,7,0,No
+CUST-0182,65,Female,Hyderabad,26,Premium,Six-Month,Cash,No Internet,1018,23042.8,3,0,No
+CUST-0183,60,Male,Hyderabad,7,Basic,Six-Month,UPI,No Internet,369,2234.51,2,1,Yes
+CUST-0184,53,Male,Kolkata,61,Standard,Annual,Debit Card,DSL,631,34365.24,0,0,No
+CUST-0185,23,Male,Lucknow,5,Basic,Six-Month,Debit Card,Fiber Optic,350,1694.34,2,0,No
+CUST-0186,36,Male,Mumbai,39,Premium,Annual,Credit Card,DSL,1021,36559.91,8,0,No
+CUST-0187,26,Female,Chennai,25,Basic,Six-Month,Debit Card,No Internet,366,8667.27,2,1,Yes
+CUST-0188,39,Female,Kanpur,25,Basic,Annual,Net Banking,DSL,380,8542.3,6,0,No
+CUST-0189,29,Male,Jaipur,42,Basic,Month-to-Month,UPI,DSL,309,11900.96,4,0,No
+CUST-0190,37,Male,Chennai,47,Premium,Month-to-Month,Credit Card,No Internet,979,42323.18,2,0,No
+CUST-0191,50,Female,Delhi,38,Standard,Annual,Debit Card,Fiber Optic,583,20419.95,7,0,No
+CUST-0192,56,Female,Kolkata,71,Standard,Annual,Debit Card,Fiber Optic,569,37523.64,8,0,No
+CUST-0193,22,Male,Mumbai,71,Premium,Month-to-Month,Cash,No Internet,987,61294.99,8,0,No
+CUST-0194,61,Male,Kanpur,63,Basic,Annual,Net Banking,Fiber Optic,365,20000.86,6,0,No
+CUST-0195,21,Female,Chennai,3,Standard,Six-Month,Credit Card,No Internet,604,1697.39,0,1,Yes
+CUST-0196,62,Male,Lucknow,8,Basic,Six-Month,Credit Card,DSL,353,2476.64,2,0,No
+CUST-0197,64,Female,Pune,49,Standard,Six-Month,Net Banking,Fiber Optic,687,29285.08,5,1,Yes
+CUST-0198,52,Female,Lucknow,17,Premium,Month-to-Month,Credit Card,Fiber Optic,1025,16021.43,8,1,Yes
+CUST-0199,42,Male,Hyderabad,59,Standard,Month-to-Month,UPI,Fiber Optic,577,29101.07,6,0,No
+CUST-0200,19,Male,Hyderabad,9,Basic,Annual,Credit Card,DSL,261,2082.88,0,0,No
+CUST-0201,32,Male,Mumbai,18,Premium,Six-Month,Debit Card,No Internet,1096,17712.5,5,1,Yes
+CUST-0202,27,Male,Kolkata,39,Standard,Month-to-Month,Cash,No Internet,593,21829.55,6,0,No
+CUST-0203,21,Female,Kolkata,68,Standard,Annual,Net Banking,DSL,587,35724.15,2,0,No
+CUST-0204,48,Male,Hyderabad,39,Premium,Month-to-Month,Net Banking,Fiber Optic,1092,38836.07,6,0,No
+CUST-0205,26,Female,Hyderabad,33,Basic,Six-Month,Credit Card,DSL,343,9778.14,3,1,Yes
+CUST-0206,42,Male,Delhi,25,Premium,Annual,Cash,Fiber Optic,1071,23597.7,5,0,No
+CUST-0207,18,Male,Hyderabad,16,Premium,Six-Month,Debit Card,No Internet,1001,14566.47,3,0,No
+CUST-0208,36,Female,Jaipur,69,Premium,Six-Month,UPI,DSL,1041,66579.91,7,0,No
+CUST-0209,64,Female,Pune,27,Standard,Six-Month,Net Banking,Fiber Optic,693,18329.53,2,1,Yes
+CUST-0210,53,Female,Chennai,20,Basic,Six-Month,Debit Card,DSL,394,7683.03,7,0,No
+CUST-0211,61,Female,Chennai,63,Premium,Annual,Net Banking,DSL,992,59990.9,5,0,No
+CUST-0212,64,Female,Bangalore,70,Premium,Month-to-Month,Cash,Fiber Optic,968,67202.89,0,0,No
+CUST-0213,44,Male,Hyderabad,9,Premium,Month-to-Month,Credit Card,Fiber Optic,1078,8910.33,0,0,No
+CUST-0214,60,Female,Jaipur,3,Basic,Annual,Cash,DSL,252,644.5,4,0,No
+CUST-0215,36,Male,Lucknow,56,Basic,Month-to-Month,Credit Card,No Internet,287,14242.13,8,1,Yes
+CUST-0216,40,Female,Kolkata,11,Standard,Six-Month,Net Banking,No Internet,611,6711.15,3,0,No
+CUST-0217,23,Male,Delhi,52,Standard,Six-Month,Cash,DSL,563,27680.82,2,0,No
+CUST-0218,45,Female,Kanpur,13,Premium,Month-to-Month,Debit Card,Fiber Optic,1094,13103.08,0,0,No
+CUST-0219,61,Female,Lucknow,5,Basic,Six-Month,Credit Card,Fiber Optic,399,1738.9,6,0,No
+CUST-0220,37,Male,Kanpur,31,Premium,Six-Month,Cash,DSL,1047,31267.17,2,0,No
+CUST-0221,62,Male,Lucknow,45,Basic,Month-to-Month,Net Banking,Fiber Optic,268,10867.13,6,0,No
+CUST-0222,38,Male,Chennai,58,Standard,Month-to-Month,UPI,No Internet,645,34221.81,6,1,Yes
+CUST-0223,57,Female,Hyderabad,10,Basic,Six-Month,Debit Card,DSL,288,2767.53,5,1,Yes
+CUST-0224,23,Male,Chennai,57,Standard,Six-Month,Credit Card,Fiber Optic,571,28579.81,7,0,No
+CUST-0225,50,Female,Delhi,4,Basic,Six-Month,Cash,Fiber Optic,332,1300.85,0,1,Yes
+CUST-0226,42,Male,Lucknow,32,Premium,Annual,Debit Card,No Internet,1046,29302.23,4,0,No
+CUST-0227,49,Male,Delhi,22,Standard,Six-Month,Net Banking,DSL,672,14302.04,5,1,Yes
+CUST-0228,33,Female,Kanpur,26,Standard,Month-to-Month,Debit Card,DSL,550,14190.23,5,0,No
+CUST-0229,42,Female,Jaipur,43,Standard,Annual,Cash,Fiber Optic,625,24136.43,3,0,No
+CUST-0230,29,Female,Pune,38,Premium,Annual,Net Banking,No Internet,1011,34533.28,4,0,No
+CUST-0231,43,Female,Delhi,26,Premium,Annual,Debit Card,No Internet,1089,24181.22,7,0,No
+CUST-0232,31,Female,Chennai,9,Standard,Annual,Net Banking,Fiber Optic,626,4993.43,2,0,No
+CUST-0233,42,Male,Jaipur,62,Premium,Six-Month,Cash,No Internet,1056,60990.23,5,0,No
+CUST-0234,52,Male,Delhi,32,Premium,Annual,UPI,Fiber Optic,960,28707.32,6,0,No
+CUST-0235,39,Female,Delhi,2,Basic,Six-Month,Debit Card,No Internet,381,711.48,3,1,Yes
+CUST-0236,43,Female,Kanpur,65,Basic,Six-Month,Credit Card,DSL,275,15985.88,1,0,No
+CUST-0237,64,Male,Pune,40,Standard,Six-Month,Debit Card,No Internet,672,24252.35,1,0,No
+CUST-0238,62,Female,Pune,9,Standard,Month-to-Month,Credit Card,Fiber Optic,636,5421.75,2,0,No
+CUST-0239,65,Male,Lucknow,23,Premium,Month-to-Month,UPI,No Internet,1058,24182.38,3,0,No
+CUST-0240,58,Male,Bangalore,56,Standard,Month-to-Month,Cash,Fiber Optic,664,34909.47,6,1,Yes
+CUST-0241,31,Male,Chennai,9,Premium,Month-to-Month,Cash,Fiber Optic,1042,8429.86,7,1,Yes
+CUST-0242,60,Female,Lucknow,41,Premium,Six-Month,Cash,DSL,1099,39072.23,5,0,No
+CUST-0243,57,Male,Chennai,11,Premium,Month-to-Month,UPI,Fiber Optic,1010,9952.42,2,0,No
+CUST-0244,27,Female,Kolkata,18,Premium,Six-Month,Net Banking,Fiber Optic,1073,18258.01,2,0,No
+CUST-0245,49,Female,Bangalore,24,Standard,Six-Month,Cash,Fiber Optic,640,15249.04,7,1,Yes
+CUST-0246,42,Female,Kolkata,63,Standard,Annual,Net Banking,DSL,591,32109.76,0,0,No
+CUST-0247,32,Female,Mumbai,36,Basic,Annual,UPI,Fiber Optic,366,12317.55,7,0,No
+CUST-0248,25,Male,Chennai,70,Standard,Annual,Credit Card,No Internet,661,43121.46,6,0,No
+CUST-0249,59,Male,Chennai,5,Standard,Six-Month,UPI,Fiber Optic,661,3238.22,1,0,No
+CUST-0250,33,Male,Kanpur,45,Premium,Annual,Net Banking,Fiber Optic,984,42850.97,3,0,No
+CUST-0251,54,Female,Lucknow,36,Premium,Annual,Debit Card,DSL,1023,32902.13,4,0,No
+CUST-0252,50,Male,Bangalore,53,Basic,Six-Month,Debit Card,No Internet,282,13263.85,5,0,No
+CUST-0253,61,Female,Jaipur,19,Premium,Annual,UPI,No Internet,1055,18166.3,1,0,No
+CUST-0254,23,Female,Lucknow,36,Premium,Six-Month,Net Banking,DSL,1032,34822.32,1,0,No
+CUST-0255,47,Female,Delhi,69,Standard,Month-to-Month,Net Banking,Fiber Optic,675,41464.82,4,0,No
+CUST-0256,54,Male,Kanpur,63,Standard,Annual,Credit Card,Fiber Optic,574,34134.29,7,1,Yes
+CUST-0257,28,Female,Jaipur,1,Standard,Month-to-Month,Debit Card,No Internet,626,547.03,4,1,Yes
+CUST-0258,41,Female,Delhi,48,Premium,Annual,Debit Card,Fiber Optic,1050,47569.57,3,0,No
+CUST-0259,23,Male,Mumbai,28,Standard,Month-to-Month,Debit Card,No Internet,606,15744.89,7,1,Yes
+CUST-0260,62,Female,Delhi,55,Premium,Month-to-Month,Net Banking,Fiber Optic,1007,50259.7,1,1,Yes
+CUST-0261,41,Female,Bangalore,49,Basic,Annual,Debit Card,Fiber Optic,384,17583.43,2,0,No
+CUST-0262,64,Male,Bangalore,53,Premium,Annual,Net Banking,Fiber Optic,971,50664.75,2,0,No
+CUST-0263,55,Female,Pune,55,Standard,Month-to-Month,Debit Card,DSL,570,27814.51,4,0,No
+CUST-0264,62,Male,Chennai,27,Premium,Annual,Cash,Fiber Optic,1049,25330.15,0,0,No
+CUST-0265,33,Female,Kolkata,15,Basic,Six-Month,Cash,Fiber Optic,384,5663.86,0,0,No
+CUST-0266,38,Male,Kolkata,54,Standard,Annual,Debit Card,DSL,567,26101.95,1,1,Yes
+CUST-0267,31,Male,Mumbai,51,Premium,Six-Month,Cash,DSL,1057,51495.83,1,0,No
+CUST-0268,52,Male,Chennai,11,Standard,Month-to-Month,Cash,Fiber Optic,588,6018.21,6,0,No
+CUST-0269,59,Male,Chennai,56,Premium,Month-to-Month,Credit Card,Fiber Optic,971,53761.23,1,0,No
+CUST-0270,56,Male,Chennai,23,Basic,Month-to-Month,Debit Card,No Internet,251,5048.92,5,1,Yes
+CUST-0271,64,Female,Bangalore,48,Basic,Annual,UPI,No Internet,279,12932.85,0,0,No
+CUST-0272,45,Female,Lucknow,9,Standard,Annual,Cash,No Internet,568,4725.65,8,0,No
+CUST-0273,49,Male,Pune,21,Standard,Month-to-Month,Cash,No Internet,578,10733.16,8,1,Yes
+CUST-0274,18,Male,Mumbai,61,Standard,Six-Month,Debit Card,Fiber Optic,558,31755.06,6,0,No
+CUST-0275,33,Female,Pune,35,Basic,Annual,UPI,Fiber Optic,377,12548.43,0,0,No
+CUST-0276,51,Male,Kolkata,9,Standard,Six-Month,UPI,DSL,571,4794.5,0,0,No
+CUST-0277,36,Female,Kanpur,32,Standard,Six-Month,Cash,DSL,599,18398.78,8,0,No
+CUST-0278,33,Male,Mumbai,53,Basic,Month-to-Month,Cash,DSL,251,13205.2,0,0,No
+CUST-0279,42,Female,Delhi,27,Premium,Month-to-Month,Net Banking,DSL,964,25920.87,2,0,No
+CUST-0280,23,Male,Hyderabad,67,Standard,Annual,UPI,DSL,570,35788.44,8,0,No
+CUST-0281,43,Male,Kanpur,8,Standard,Annual,Debit Card,Fiber Optic,623,4431.52,5,0,No
+CUST-0282,43,Female,Pune,58,Standard,Month-to-Month,Credit Card,Fiber Optic,583,32697.82,1,1,Yes
+CUST-0283,28,Female,Jaipur,41,Standard,Month-to-Month,Cash,DSL,602,22652.83,7,1,Yes
+CUST-0284,25,Male,Bangalore,39,Premium,Annual,Cash,Fiber Optic,1004,38192.32,5,0,No
+CUST-0285,63,Male,Pune,51,Premium,Month-to-Month,UPI,DSL,993,43282.66,6,0,No
+CUST-0286,53,Male,Delhi,60,Basic,Month-to-Month,Credit Card,Fiber Optic,264,15436.96,3,1,Yes
+CUST-0287,43,Female,Delhi,34,Basic,Month-to-Month,Credit Card,Fiber Optic,362,11955.93,1,0,No
+CUST-0288,39,Male,Mumbai,60,Basic,Month-to-Month,Cash,DSL,350,19412.8,6,0,No
+CUST-0289,29,Female,Hyderabad,24,Standard,Six-Month,Net Banking,Fiber Optic,557,12594.21,3,0,No
+CUST-0290,49,Female,Lucknow,62,Basic,Month-to-Month,UPI,DSL,284,16074.08,8,1,Yes
+CUST-0291,52,Male,Kolkata,46,Standard,Annual,Net Banking,DSL,693,29498.59,6,0,No
+CUST-0292,19,Female,Kanpur,29,Basic,Six-Month,Credit Card,DSL,384,10062.66,3,0,No
+CUST-0293,24,Male,Hyderabad,35,Premium,Annual,Credit Card,Fiber Optic,1096,37476.79,6,0,No
+CUST-0294,29,Male,Hyderabad,41,Premium,Annual,UPI,No Internet,956,37452.48,5,0,No
+CUST-0295,54,Male,Kanpur,25,Standard,Annual,UPI,Fiber Optic,674,14418.45,0,0,No
+CUST-0296,32,Male,Lucknow,62,Basic,Six-Month,Cash,Fiber Optic,282,15755.07,2,0,No
+CUST-0297,38,Male,Mumbai,19,Premium,Annual,Debit Card,Fiber Optic,1083,20146.95,1,0,No
+CUST-0298,60,Female,Kanpur,13,Standard,Six-Month,UPI,Fiber Optic,589,7349.59,6,0,No
+CUST-0299,49,Female,Bangalore,72,Premium,Annual,UPI,Fiber Optic,1099,76925.72,6,0,No
+CUST-0300,62,Female,Bangalore,23,Premium,Month-to-Month,Cash,DSL,1094,21509.92,5,0,No
+CUST-0301,57,Male,Kanpur,14,Standard,Month-to-Month,UPI,No Internet,568,7043.08,5,1,Yes
+CUST-0302,23,Female,Jaipur,2,Standard,Month-to-Month,Debit Card,No Internet,566,1021.71,1,0,No
+CUST-0303,21,Female,Jaipur,54,Basic,Six-Month,Net Banking,DSL,338,17009.1,1,0,No
+CUST-0304,54,Male,Bangalore,58,Basic,Month-to-Month,UPI,Fiber Optic,330,17018.7,1,1,Yes
+CUST-0305,28,Female,Bangalore,10,Premium,Month-to-Month,UPI,No Internet,1072,10244.84,6,0,No
+CUST-0306,28,Female,Bangalore,7,Basic,Six-Month,Debit Card,Fiber Optic,353,2358.77,8,1,Yes
+CUST-0307,36,Female,Hyderabad,13,Basic,Six-Month,Cash,No Internet,374,4244.71,5,1,Yes
+CUST-0308,23,Female,Kanpur,62,Basic,Month-to-Month,Credit Card,Fiber Optic,292,17121.47,1,0,No
+CUST-0309,25,Female,Kolkata,61,Standard,Annual,UPI,Fiber Optic,688,38112.36,5,0,No
+CUST-0310,41,Male,Jaipur,6,Standard,Six-Month,Net Banking,DSL,606,3547.14,0,0,No
+CUST-0311,62,Male,Delhi,45,Premium,Six-Month,Cash,Fiber Optic,1090,42141.19,6,0,No
+CUST-0312,44,Female,Kanpur,31,Standard,Six-Month,Credit Card,DSL,557,15977.42,8,0,No
+CUST-0313,61,Male,Delhi,58,Basic,Month-to-Month,Debit Card,Fiber Optic,281,13957.63,1,0,No
+CUST-0314,45,Male,Bangalore,34,Standard,Annual,Credit Card,Fiber Optic,648,20565.87,8,0,No
+CUST-0315,35,Female,Mumbai,67,Standard,Month-to-Month,Net Banking,Fiber Optic,586,36709.54,1,0,No
+CUST-0316,54,Male,Chennai,69,Standard,Six-Month,UPI,DSL,673,43455.91,7,1,Yes
+CUST-0317,35,Female,Bangalore,52,Basic,Six-Month,UPI,No Internet,309,13776.6,7,0,No
+CUST-0318,41,Male,Pune,39,Standard,Six-Month,Net Banking,No Internet,574,22293.65,3,0,No
+CUST-0319,65,Female,Pune,35,Premium,Six-Month,Cash,No Internet,971,29845.3,3,0,No
+CUST-0320,44,Female,Lucknow,48,Basic,Annual,Debit Card,Fiber Optic,328,15058.12,6,0,No
+CUST-0321,51,Male,Bangalore,25,Basic,Month-to-Month,Debit Card,Fiber Optic,365,7825.45,5,0,No
+CUST-0322,35,Female,Jaipur,65,Standard,Annual,Credit Card,No Internet,556,32030.55,7,0,No
+CUST-0323,29,Female,Kanpur,71,Standard,Six-Month,Debit Card,DSL,572,36256.79,6,1,Yes
+CUST-0324,54,Male,Hyderabad,29,Premium,Month-to-Month,UPI,No Internet,1053,28307.56,0,0,No
+CUST-0325,26,Male,Kanpur,2,Basic,Six-Month,Cash,DSL,319,582.86,6,0,No
+CUST-0326,47,Female,Hyderabad,60,Standard,Annual,Cash,No Internet,650,36569.25,0,0,No
+CUST-0327,60,Female,Lucknow,37,Standard,Annual,Credit Card,DSL,565,18823.75,4,0,No
+CUST-0328,35,Female,Chennai,25,Basic,Annual,Debit Card,Fiber Optic,352,8351.9,2,0,No
+CUST-0329,59,Female,Chennai,34,Standard,Six-Month,Net Banking,No Internet,558,17785.37,3,0,No
+CUST-0330,63,Male,Lucknow,61,Premium,Six-Month,Cash,DSL,992,59065.51,8,0,No
+CUST-0331,24,Female,Bangalore,34,Premium,Annual,Debit Card,No Internet,1034,33333.7,3,0,No
+CUST-0332,65,Female,Kolkata,43,Standard,Six-Month,Cash,DSL,667,28040.9,7,1,Yes
+CUST-0333,58,Male,Jaipur,25,Premium,Month-to-Month,Net Banking,No Internet,1025,23369.13,2,1,Yes
+CUST-0334,30,Female,Kolkata,59,Basic,Six-Month,Debit Card,Fiber Optic,373,19803.98,2,0,No
+CUST-0335,21,Male,Jaipur,36,Basic,Month-to-Month,Cash,Fiber Optic,374,13030.21,1,1,Yes
+CUST-0336,45,Female,Kolkata,55,Standard,Six-Month,Credit Card,Fiber Optic,685,33150.69,5,0,No
+CUST-0337,38,Male,Mumbai,1,Premium,Annual,Debit Card,Fiber Optic,1037,930.0,1,0,No
+CUST-0338,55,Female,Bangalore,9,Basic,Six-Month,UPI,DSL,382,3229.85,5,0,No
+CUST-0339,61,Male,Pune,63,Standard,Month-to-Month,Debit Card,DSL,553,30806.83,2,1,Yes
+CUST-0340,19,Male,Delhi,47,Premium,Annual,Credit Card,DSL,1014,46022.73,0,0,No
+CUST-0341,21,Male,Mumbai,7,Premium,Month-to-Month,Net Banking,DSL,1046,6359.44,4,0,No
+CUST-0342,27,Male,Mumbai,39,Standard,Annual,Credit Card,No Internet,682,23685.43,2,0,No
+CUST-0343,24,Male,Chennai,15,Basic,Six-Month,Debit Card,No Internet,300,4350.12,8,0,No
+CUST-0344,40,Female,Chennai,21,Basic,Annual,Net Banking,Fiber Optic,372,7027.6,0,1,Yes
+CUST-0345,23,Male,Kanpur,64,Basic,Month-to-Month,Cash,Fiber Optic,274,17285.53,3,0,No
+CUST-0346,36,Female,Jaipur,7,Basic,Month-to-Month,Credit Card,DSL,341,2315.96,5,1,Yes
+CUST-0347,25,Male,Mumbai,2,Basic,Annual,Debit Card,DSL,340,669.24,4,0,No
+CUST-0348,23,Female,Pune,24,Basic,Six-Month,Net Banking,DSL,318,7443.92,7,0,No
+CUST-0349,59,Male,Delhi,17,Premium,Annual,Credit Card,Fiber Optic,975,15123.1,7,0,No
+CUST-0350,61,Female,Bangalore,49,Standard,Annual,Credit Card,No Internet,582,26306.77,7,0,No
+CUST-0351,44,Female,Mumbai,9,Standard,Annual,UPI,Fiber Optic,683,5932.65,3,0,No
+CUST-0352,60,Female,Lucknow,67,Premium,Annual,Cash,Fiber Optic,1059,67352.63,3,0,No
+CUST-0353,60,Female,Bangalore,72,Premium,Month-to-Month,Credit Card,No Internet,989,65926.87,7,0,No
+CUST-0354,28,Male,Jaipur,42,Basic,Six-Month,UPI,Fiber Optic,378,14024.95,6,0,No
+CUST-0355,33,Male,Jaipur,57,Premium,Six-Month,Credit Card,DSL,1063,54374.92,7,0,No
+CUST-0356,19,Male,Kolkata,53,Basic,Annual,Cash,Fiber Optic,272,13965.75,4,0,No
+CUST-0357,53,Male,Jaipur,44,Standard,Month-to-Month,Debit Card,DSL,633,26014.4,7,0,No
+CUST-0358,41,Female,Delhi,13,Premium,Month-to-Month,Credit Card,DSL,1039,13162.34,4,0,No
+CUST-0359,41,Male,Mumbai,22,Standard,Month-to-Month,Net Banking,Fiber Optic,614,12719.51,3,1,Yes
+CUST-0360,43,Male,Jaipur,25,Premium,Six-Month,Credit Card,DSL,960,23735.86,1,0,No
+CUST-0361,46,Female,Kanpur,65,Basic,Six-Month,Credit Card,No Internet,261,15828.07,6,0,No
+CUST-0362,48,Male,Kanpur,23,Premium,Month-to-Month,Credit Card,DSL,1031,21949.14,6,1,Yes
+CUST-0363,56,Male,Chennai,51,Standard,Six-Month,Net Banking,Fiber Optic,584,27160.38,8,0,No
+CUST-0364,62,Female,Lucknow,28,Basic,Month-to-Month,Cash,No Internet,323,8618.86,2,0,No
+CUST-0365,59,Male,Lucknow,70,Premium,Annual,UPI,No Internet,978,66003.4,8,0,No
+CUST-0366,54,Female,Lucknow,37,Standard,Month-to-Month,Cash,Fiber Optic,555,18627.93,0,0,No
+CUST-0367,30,Female,Bangalore,37,Premium,Six-Month,Debit Card,Fiber Optic,1024,33364.18,8,1,Yes
+CUST-0368,46,Male,Kanpur,72,Basic,Annual,Cash,DSL,309,20615.85,4,0,No
+CUST-0369,21,Female,Kolkata,54,Premium,Six-Month,Cash,Fiber Optic,952,49431.39,3,0,No
+CUST-0370,46,Male,Pune,70,Premium,Annual,Debit Card,No Internet,998,62463.69,2,0,No
+CUST-0371,22,Male,Bangalore,66,Basic,Six-Month,Credit Card,DSL,320,19715.3,2,0,No
+CUST-0372,34,Male,Pune,60,Premium,Month-to-Month,Credit Card,Fiber Optic,1031,58119.45,4,0,No
+CUST-0373,54,Female,Delhi,41,Premium,Month-to-Month,Debit Card,No Internet,966,38336.18,2,0,No
+CUST-0374,52,Female,Delhi,45,Basic,Month-to-Month,UPI,DSL,341,13718.98,8,1,Yes
+CUST-0375,53,Male,Delhi,45,Standard,Month-to-Month,Cash,No Internet,611,27325.48,5,1,Yes
+CUST-0376,25,Female,Chennai,70,Premium,Six-Month,Credit Card,No Internet,1044,67755.86,8,0,No
+CUST-0377,20,Female,Hyderabad,42,Premium,Month-to-Month,Credit Card,Fiber Optic,1086,42418.29,1,0,No
+CUST-0378,58,Male,Kolkata,14,Basic,Annual,Net Banking,No Internet,267,3596.08,2,1,Yes
+CUST-0379,63,Female,Mumbai,12,Basic,Month-to-Month,Debit Card,DSL,391,4037.78,3,0,No
+CUST-0380,44,Female,Jaipur,52,Standard,Six-Month,Credit Card,DSL,579,28007.22,1,0,No
+CUST-0381,55,Male,Delhi,46,Premium,Month-to-Month,UPI,No Internet,1026,44410.72,4,0,No
+CUST-0382,46,Female,Kolkata,4,Standard,Month-to-Month,Cash,Fiber Optic,583,2243.41,8,1,Yes
+CUST-0383,58,Male,Chennai,48,Basic,Annual,Cash,Fiber Optic,280,11508.21,6,0,No
+CUST-0384,23,Female,Hyderabad,45,Basic,Six-Month,Cash,Fiber Optic,290,11452.67,4,0,No
+CUST-0385,29,Male,Lucknow,60,Premium,Annual,Credit Card,DSL,966,51445.48,3,0,No
+CUST-0386,49,Female,Pune,17,Premium,Annual,Debit Card,Fiber Optic,1021,16366.39,3,0,No
+CUST-0387,46,Female,Kanpur,40,Premium,Annual,Debit Card,No Internet,1094,39588.53,5,0,No
+CUST-0388,28,Male,Pune,32,Basic,Annual,Net Banking,DSL,341,9495.03,5,0,No
+CUST-0389,47,Female,Pune,40,Standard,Annual,Credit Card,Fiber Optic,569,22219.88,2,0,No
+CUST-0390,30,Female,Delhi,10,Basic,Annual,Credit Card,No Internet,397,3615.76,3,0,No
+CUST-0391,53,Female,Lucknow,70,Standard,Annual,Debit Card,DSL,649,40137.22,4,0,No
+CUST-0392,50,Male,Kolkata,47,Premium,Month-to-Month,Debit Card,No Internet,991,44880.71,2,0,No
+CUST-0393,29,Male,Jaipur,46,Basic,Month-to-Month,Net Banking,Fiber Optic,265,10844.88,3,1,Yes
+CUST-0394,31,Female,Kolkata,61,Standard,Month-to-Month,Credit Card,No Internet,631,33313.34,8,0,No
+CUST-0395,35,Female,Kanpur,70,Premium,Month-to-Month,Net Banking,No Internet,1045,66185.72,1,0,No
+CUST-0396,42,Male,Lucknow,52,Standard,Six-Month,Net Banking,DSL,550,26462.88,2,0,No
+CUST-0397,32,Male,Lucknow,36,Basic,Month-to-Month,Debit Card,Fiber Optic,341,11543.16,1,0,No
+CUST-0398,44,Female,Delhi,62,Premium,Six-Month,Net Banking,Fiber Optic,990,58132.32,6,1,Yes
+CUST-0399,20,Male,Kanpur,21,Basic,Annual,Cash,Fiber Optic,395,7233.49,2,0,No
+CUST-0400,29,Female,Kanpur,3,Premium,Annual,UPI,Fiber Optic,1004,2763.15,7,0,No
+CUST-0401,28,Male,Kolkata,19,Premium,Month-to-Month,Cash,No Internet,1079,18239.29,5,0,No
+CUST-0402,56,Male,Hyderabad,49,Standard,Month-to-Month,Credit Card,Fiber Optic,600,27295.16,8,0,No
+CUST-0403,27,Male,Bangalore,61,Premium,Annual,Credit Card,No Internet,1077,63256.85,1,0,No
+CUST-0404,26,Male,Kolkata,67,Standard,Six-Month,Credit Card,No Internet,684,41902.53,7,0,No
+CUST-0405,42,Female,Kanpur,13,Standard,Month-to-Month,UPI,DSL,608,7797.4,1,1,Yes
+CUST-0406,52,Female,Chennai,25,Basic,Annual,Credit Card,No Internet,382,8286.29,0,0,No
+CUST-0407,31,Female,Kolkata,47,Basic,Month-to-Month,Net Banking,No Internet,398,16611.77,8,1,Yes
+CUST-0408,41,Female,Kolkata,27,Standard,Annual,Cash,DSL,594,14522.92,8,0,No
+CUST-0409,37,Female,Kolkata,18,Premium,Month-to-Month,Debit Card,DSL,990,15415.04,8,1,Yes
+CUST-0410,39,Male,Bangalore,50,Premium,Month-to-Month,Credit Card,Fiber Optic,1069,52855.6,6,1,Yes
+CUST-0411,34,Male,Pune,11,Premium,Month-to-Month,Net Banking,DSL,1082,10628.13,0,0,No
+CUST-0412,29,Female,Jaipur,2,Basic,Annual,Cash,DSL,298,509.6,8,0,No
+CUST-0413,32,Male,Mumbai,47,Basic,Annual,Credit Card,Fiber Optic,271,12730.92,6,0,No
+CUST-0414,43,Female,Kanpur,26,Premium,Month-to-Month,Credit Card,Fiber Optic,1089,25275.17,8,0,No
+CUST-0415,40,Female,Chennai,29,Premium,Month-to-Month,Net Banking,DSL,1096,27038.58,2,0,No
+CUST-0416,24,Male,Lucknow,38,Standard,Month-to-Month,Cash,DSL,686,25337.37,4,0,No
+CUST-0417,42,Female,Hyderabad,44,Standard,Annual,Net Banking,No Internet,556,22563.04,4,0,No
+CUST-0418,58,Male,Hyderabad,41,Standard,Six-Month,Cash,No Internet,551,21577.18,4,0,No
+CUST-0419,23,Female,Pune,10,Premium,Month-to-Month,Net Banking,DSL,1039,9172.14,4,1,Yes
+CUST-0420,65,Male,Jaipur,26,Basic,Annual,Debit Card,DSL,301,6921.17,3,0,No
+CUST-0421,40,Male,Delhi,16,Basic,Annual,Net Banking,No Internet,250,3858.55,8,0,No
+CUST-0422,48,Female,Kanpur,41,Standard,Annual,UPI,DSL,595,24337.9,8,0,No
+CUST-0423,32,Male,Mumbai,68,Standard,Six-Month,Cash,Fiber Optic,677,41528.77,2,0,No
+CUST-0424,25,Female,Pune,2,Basic,Annual,Debit Card,DSL,397,686.9,5,0,No
+CUST-0425,34,Male,Lucknow,34,Basic,Six-Month,Net Banking,No Internet,336,10337.45,7,1,Yes
+CUST-0426,44,Female,Pune,52,Standard,Six-Month,Debit Card,No Internet,582,30169.91,3,0,No
+CUST-0427,64,Female,Hyderabad,72,Standard,Six-Month,Debit Card,Fiber Optic,587,38922.95,0,0,No
+CUST-0428,49,Male,Lucknow,69,Premium,Six-Month,Net Banking,DSL,1013,65306.22,0,0,No
+CUST-0429,62,Male,Mumbai,28,Standard,Six-Month,Credit Card,DSL,634,15780.91,5,0,No
+CUST-0430,34,Female,Mumbai,53,Basic,Six-Month,Cash,Fiber Optic,396,19652.83,8,1,Yes
+CUST-0431,36,Female,Pune,66,Standard,Annual,Net Banking,Fiber Optic,646,40165.23,7,0,No
+CUST-0432,27,Male,Pune,54,Premium,Annual,Cash,DSL,967,45004.96,5,0,No
+CUST-0433,38,Female,Chennai,51,Standard,Six-Month,UPI,No Internet,699,33087.28,7,0,No
+CUST-0434,29,Male,Bangalore,31,Premium,Six-Month,Credit Card,Fiber Optic,991,27942.5,1,0,No
+CUST-0435,48,Male,Mumbai,51,Premium,Month-to-Month,Credit Card,DSL,988,43467.04,6,0,No
+CUST-0436,33,Female,Jaipur,17,Basic,Annual,Debit Card,Fiber Optic,257,4148.51,5,0,No
+CUST-0437,47,Female,Lucknow,57,Basic,Annual,Cash,Fiber Optic,365,19653.59,6,0,No
+CUST-0438,58,Female,Pune,62,Premium,Month-to-Month,Credit Card,DSL,1027,57616.53,4,1,Yes
+CUST-0439,18,Male,Lucknow,18,Standard,Six-Month,Net Banking,No Internet,551,9453.5,7,0,No
+CUST-0440,48,Female,Mumbai,56,Standard,Annual,Debit Card,Fiber Optic,689,34958.9,6,0,No
+CUST-0441,45,Female,Hyderabad,21,Premium,Annual,Net Banking,DSL,1005,18771.78,6,0,No
+CUST-0442,51,Female,Chennai,69,Standard,Six-Month,Debit Card,Fiber Optic,595,35738.11,1,0,No
+CUST-0443,57,Female,Chennai,63,Basic,Six-Month,Credit Card,Fiber Optic,261,16368.31,0,0,No
+CUST-0444,24,Female,Chennai,17,Premium,Six-Month,Credit Card,Fiber Optic,972,14418.88,7,0,No
+CUST-0445,44,Female,Jaipur,48,Standard,Annual,Credit Card,DSL,569,26671.04,2,0,No
+CUST-0446,43,Male,Lucknow,61,Basic,Month-to-Month,UPI,DSL,252,13347.42,3,0,No
+CUST-0447,46,Male,Mumbai,26,Standard,Annual,Credit Card,No Internet,602,14414.3,4,0,No
+CUST-0448,28,Male,Lucknow,67,Basic,Six-Month,Net Banking,No Internet,325,19157.83,0,0,No
+CUST-0449,31,Male,Hyderabad,56,Standard,Month-to-Month,Debit Card,DSL,698,33926.33,3,1,Yes
+CUST-0450,20,Female,Kanpur,20,Standard,Month-to-Month,Debit Card,Fiber Optic,676,11677.36,5,0,No
+CUST-0451,58,Male,Mumbai,46,Premium,Month-to-Month,Cash,Fiber Optic,981,41659.26,5,0,No
+CUST-0452,59,Female,Jaipur,25,Basic,Annual,Net Banking,DSL,283,6279.8,0,0,No
+CUST-0453,46,Female,Lucknow,63,Basic,Annual,Debit Card,No Internet,338,19133.77,7,0,No
+CUST-0454,56,Male,Delhi,68,Basic,Six-Month,UPI,DSL,387,23817.74,0,0,No
+CUST-0455,50,Female,Bangalore,3,Premium,Six-Month,Cash,Fiber Optic,1031,2963.56,8,0,No
+CUST-0456,30,Female,Lucknow,20,Premium,Six-Month,UPI,DSL,1031,17868.67,8,0,No
+CUST-0457,20,Male,Bangalore,5,Basic,Month-to-Month,Net Banking,Fiber Optic,274,1171.04,6,1,Yes
+CUST-0458,51,Female,Mumbai,47,Basic,Annual,Credit Card,Fiber Optic,302,13461.06,1,0,No
+CUST-0459,58,Male,Pune,72,Premium,Six-Month,UPI,No Internet,963,67501.82,4,0,No
+CUST-0460,64,Male,Chennai,10,Basic,Annual,Credit Card,Fiber Optic,308,2863.63,3,0,No
+CUST-0461,60,Male,Kanpur,23,Premium,Annual,Cash,DSL,976,21661.03,5,0,No
+CUST-0462,62,Female,Delhi,22,Basic,Annual,Net Banking,No Internet,335,6991.4,8,0,No
+CUST-0463,46,Female,Pune,71,Standard,Six-Month,Net Banking,No Internet,659,45568.89,5,0,No
+CUST-0464,54,Male,Kolkata,71,Premium,Six-Month,UPI,DSL,1063,75018.17,0,0,No
+CUST-0465,36,Male,Lucknow,18,Standard,Month-to-Month,UPI,Fiber Optic,603,10619.1,0,0,No
+CUST-0466,62,Female,Lucknow,66,Premium,Annual,Cash,Fiber Optic,973,54948.8,5,0,No
+CUST-0467,34,Female,Kanpur,32,Basic,Six-Month,UPI,Fiber Optic,395,11502.02,3,0,No
+CUST-0468,64,Female,Jaipur,23,Standard,Annual,Cash,Fiber Optic,625,12299.33,6,1,Yes
+CUST-0469,21,Female,Pune,56,Standard,Month-to-Month,Debit Card,No Internet,551,29161.48,6,1,Yes
+CUST-0470,51,Male,Pune,70,Premium,Month-to-Month,UPI,No Internet,1005,61414.12,6,0,No
+CUST-0471,56,Male,Hyderabad,56,Standard,Six-Month,Debit Card,Fiber Optic,635,30666.3,0,0,No
+CUST-0472,34,Male,Kolkata,65,Standard,Annual,Debit Card,Fiber Optic,672,40792.51,7,0,No
+CUST-0473,54,Male,Lucknow,68,Basic,Month-to-Month,Credit Card,DSL,359,21934.47,1,1,Yes
+CUST-0474,44,Female,Pune,45,Basic,Six-Month,UPI,No Internet,255,11078.56,2,0,No
+CUST-0475,57,Female,Kanpur,19,Standard,Month-to-Month,Debit Card,Fiber Optic,644,10686.91,1,1,Yes
+CUST-0476,21,Male,Kanpur,19,Standard,Month-to-Month,UPI,No Internet,577,9820.3,7,1,Yes
+CUST-0477,31,Male,Hyderabad,70,Premium,Six-Month,Cash,DSL,985,65796.27,0,0,No
+CUST-0478,60,Male,Chennai,22,Basic,Six-Month,Debit Card,No Internet,318,6002.31,0,1,Yes
+CUST-0479,60,Female,Pune,14,Basic,Six-Month,Net Banking,Fiber Optic,346,4486.91,1,0,No
+CUST-0480,49,Male,Bangalore,26,Premium,Six-Month,Cash,No Internet,954,21231.3,8,0,No
+CUST-0481,49,Female,Bangalore,3,Standard,Annual,UPI,DSL,626,1662.84,8,1,Yes
+CUST-0482,21,Female,Kolkata,4,Premium,Six-Month,Debit Card,Fiber Optic,1036,4080.08,2,1,Yes
+CUST-0483,42,Male,Kolkata,31,Premium,Month-to-Month,Net Banking,DSL,1033,29377.11,2,1,Yes
+CUST-0484,26,Male,Bangalore,40,Premium,Annual,Cash,Fiber Optic,1059,42332.59,2,0,No
+CUST-0485,54,Male,Pune,9,Premium,Annual,Credit Card,Fiber Optic,1030,9046.86,2,0,No
+CUST-0486,38,Female,Kolkata,39,Standard,Annual,UPI,Fiber Optic,597,20163.44,2,1,Yes
+CUST-0487,57,Female,Kanpur,30,Premium,Month-to-Month,Debit Card,No Internet,955,25896.43,7,1,Yes
+CUST-0488,56,Female,Pune,24,Standard,Six-Month,Net Banking,Fiber Optic,590,12446.48,0,0,No
+CUST-0489,18,Female,Kolkata,29,Premium,Annual,Debit Card,Fiber Optic,965,24530.58,7,0,No
+CUST-0490,49,Female,Jaipur,32,Standard,Six-Month,Credit Card,No Internet,646,19804.4,6,0,No
+CUST-0491,65,Male,Lucknow,14,Standard,Six-Month,Credit Card,Fiber Optic,681,8873.11,0,0,No
+CUST-0492,51,Male,Hyderabad,38,Standard,Six-Month,UPI,DSL,667,22177.07,4,0,No
+CUST-0493,21,Male,Jaipur,58,Basic,Annual,Cash,Fiber Optic,295,16542.11,8,0,No
+CUST-0494,44,Female,Jaipur,4,Basic,Six-Month,Cash,No Internet,300,1178.86,1,1,Yes
+CUST-0495,62,Male,Delhi,12,Basic,Annual,Net Banking,No Internet,341,3530.56,6,0,No
+CUST-0496,50,Male,Kolkata,71,Standard,Month-to-Month,Debit Card,DSL,693,48253.18,2,1,Yes
+CUST-0497,27,Male,Mumbai,54,Standard,Six-Month,Net Banking,DSL,595,27877.05,2,0,No
+CUST-0498,18,Female,Mumbai,59,Standard,Six-Month,Cash,Fiber Optic,675,35272.28,7,0,No
+CUST-0499,46,Male,Kanpur,1,Basic,Annual,UPI,No Internet,391,380.45,3,1,Yes
+CUST-0500,27,Male,Pune,5,Basic,Month-to-Month,Cash,No Internet,325,1461.96,1,1,Yes
+CUST-0501,44,Male,Bangalore,37,Premium,Annual,Cash,No Internet,1092,35418.67,7,0,No
+CUST-0502,41,Male,Delhi,39,Standard,Six-Month,Net Banking,Fiber Optic,658,25058.85,1,0,No
+CUST-0503,26,Male,Chennai,43,Premium,Six-Month,Cash,Fiber Optic,1002,40578.74,1,0,No
+CUST-0504,58,Male,Jaipur,37,Standard,Annual,UPI,DSL,683,23660.51,5,0,No
+CUST-0505,57,Female,Lucknow,64,Standard,Month-to-Month,Cash,Fiber Optic,623,39747.94,0,1,Yes
+CUST-0506,47,Male,Hyderabad,54,Standard,Month-to-Month,UPI,DSL,692,36280.84,3,1,Yes
+CUST-0507,30,Female,Chennai,9,Standard,Six-Month,Cash,No Internet,631,5480.55,1,0,No
+CUST-0508,39,Female,Kanpur,4,Basic,Month-to-Month,UPI,DSL,371,1465.34,0,1,Yes
+CUST-0509,48,Male,Jaipur,69,Standard,Six-Month,Net Banking,No Internet,563,37886.15,4,0,No
+CUST-0510,61,Female,Lucknow,69,Basic,Month-to-Month,Cash,No Internet,333,22286.09,5,1,Yes
+CUST-0511,27,Female,Mumbai,44,Standard,Annual,Cash,Fiber Optic,695,28771.3,2,0,No
+CUST-0512,37,Female,Mumbai,35,Standard,Month-to-Month,Net Banking,Fiber Optic,644,20686.9,4,1,Yes
+CUST-0513,37,Male,Delhi,48,Basic,Month-to-Month,Credit Card,DSL,378,15490.26,7,0,No
+CUST-0514,27,Male,Pune,62,Premium,Annual,UPI,DSL,985,58958.33,1,0,No
+CUST-0515,51,Male,Hyderabad,5,Standard,Six-Month,Cash,Fiber Optic,550,2465.78,0,0,No
+CUST-0516,56,Male,Pune,60,Basic,Month-to-Month,Cash,No Internet,328,16794.36,4,0,No
+CUST-0517,31,Female,Hyderabad,25,Standard,Six-Month,Cash,DSL,661,15709.8,4,1,Yes
+CUST-0518,35,Male,Mumbai,72,Premium,Month-to-Month,Debit Card,No Internet,1038,69684.21,4,1,Yes
+CUST-0519,63,Female,Kanpur,32,Basic,Month-to-Month,UPI,No Internet,335,9981.25,0,1,Yes
+CUST-0520,48,Male,Delhi,50,Basic,Month-to-Month,Net Banking,DSL,294,14048.81,7,0,No
+CUST-0521,37,Female,Hyderabad,69,Basic,Six-Month,Cash,Fiber Optic,272,18241.14,7,1,Yes
+CUST-0522,37,Female,Jaipur,30,Basic,Month-to-Month,Cash,DSL,342,9324.41,5,0,No
+CUST-0523,38,Female,Jaipur,4,Basic,Six-Month,Credit Card,DSL,371,1364.07,2,1,Yes
+CUST-0524,40,Male,Lucknow,14,Standard,Annual,Credit Card,DSL,691,9165.32,4,0,No
+CUST-0525,43,Female,Hyderabad,32,Premium,Month-to-Month,Net Banking,DSL,965,27826.19,6,0,No
+CUST-0526,45,Female,Lucknow,31,Basic,Annual,Credit Card,No Internet,395,11945.15,1,0,No
+CUST-0527,47,Female,Lucknow,13,Standard,Month-to-Month,UPI,DSL,566,6914.6,6,1,Yes
+CUST-0528,59,Male,Delhi,28,Basic,Annual,Credit Card,Fiber Optic,287,7376.62,4,0,No
+CUST-0529,54,Female,Hyderabad,27,Premium,Six-Month,UPI,No Internet,1026,27363.35,6,0,No
+CUST-0530,40,Male,Kanpur,2,Premium,Annual,Net Banking,Fiber Optic,1024,1759.97,8,0,No
+CUST-0531,18,Female,Delhi,37,Basic,Month-to-Month,Net Banking,No Internet,349,12187.06,6,1,Yes
+CUST-0532,45,Male,Bangalore,61,Basic,Month-to-Month,Cash,DSL,341,20301.66,2,1,Yes
+CUST-0533,60,Male,Bangalore,2,Basic,Annual,Credit Card,Fiber Optic,373,707.72,2,1,Yes
+CUST-0534,59,Female,Jaipur,55,Premium,Month-to-Month,Net Banking,No Internet,1057,54228.76,7,1,Yes
+CUST-0535,32,Male,Kolkata,1,Premium,Six-Month,Debit Card,No Internet,1077,958.95,8,0,No
+CUST-0536,20,Male,Kanpur,62,Premium,Six-Month,Credit Card,No Internet,1072,66082.54,1,0,No
+CUST-0537,64,Female,Jaipur,67,Basic,Annual,Cash,Fiber Optic,311,19188.12,1,0,No
+CUST-0538,52,Female,Kanpur,7,Standard,Annual,Credit Card,DSL,665,4314.72,7,0,No
+CUST-0539,39,Female,Pune,38,Standard,Month-to-Month,Credit Card,No Internet,626,22813.78,4,1,Yes
+CUST-0540,48,Male,Kanpur,7,Premium,Six-Month,Cash,Fiber Optic,1022,6601.1,2,0,No
+CUST-0541,35,Female,Bangalore,36,Standard,Six-Month,Credit Card,No Internet,577,19537.59,2,0,No
+CUST-0542,41,Male,Chennai,31,Standard,Month-to-Month,Cash,Fiber Optic,636,19668.89,2,0,No
+CUST-0543,27,Female,Kolkata,50,Basic,Annual,Net Banking,No Internet,291,12827.69,5,1,Yes
+CUST-0544,34,Male,Mumbai,22,Standard,Six-Month,Net Banking,DSL,670,14178.74,8,1,Yes
+CUST-0545,61,Female,Jaipur,34,Basic,Annual,Net Banking,Fiber Optic,322,10828.48,7,0,No
+CUST-0546,38,Male,Delhi,69,Premium,Six-Month,Net Banking,No Internet,1018,63235.02,4,0,No
+CUST-0547,34,Female,Jaipur,31,Premium,Annual,Cash,Fiber Optic,1082,30208.29,2,0,No
+CUST-0548,18,Male,Delhi,2,Standard,Month-to-Month,Cash,Fiber Optic,663,1197.02,4,1,Yes
+CUST-0549,20,Male,Kanpur,12,Basic,Annual,Debit Card,No Internet,280,3212.87,1,1,Yes
+CUST-0550,56,Male,Kolkata,24,Basic,Annual,Debit Card,DSL,324,7154.26,1,0,No
+CUST-0551,35,Female,Pune,33,Basic,Month-to-Month,UPI,Fiber Optic,346,10370.84,0,1,Yes
+CUST-0552,34,Male,Jaipur,9,Standard,Month-to-Month,Cash,DSL,594,5061.71,1,1,Yes
+CUST-0553,45,Male,Kanpur,14,Standard,Annual,UPI,Fiber Optic,557,6713.59,4,0,No
+CUST-0554,19,Female,Bangalore,1,Basic,Annual,Net Banking,DSL,287,274.09,6,0,No
+CUST-0555,50,Female,Jaipur,56,Standard,Annual,Credit Card,No Internet,606,28862.44,7,0,No
+CUST-0556,52,Female,Pune,39,Standard,Month-to-Month,Credit Card,DSL,685,26127.31,5,1,Yes
+CUST-0557,47,Female,Hyderabad,23,Premium,Month-to-Month,Net Banking,No Internet,997,20519.36,6,0,No
+CUST-0558,58,Female,Jaipur,11,Premium,Six-Month,Debit Card,Fiber Optic,958,9262.52,3,0,No
+CUST-0559,22,Female,Jaipur,69,Standard,Month-to-Month,Credit Card,DSL,563,34987.85,0,0,No
+CUST-0560,31,Female,Lucknow,20,Premium,Annual,Debit Card,Fiber Optic,958,18399.71,7,0,No
+CUST-0561,48,Male,Hyderabad,17,Basic,Month-to-Month,Credit Card,DSL,273,4262.42,2,0,No
+CUST-0562,22,Male,Delhi,64,Premium,Annual,Debit Card,Fiber Optic,1000,58491.63,6,0,No
+CUST-0563,61,Male,Pune,28,Basic,Annual,Debit Card,DSL,265,6441.39,2,0,No
+CUST-0564,28,Female,Lucknow,22,Standard,Month-to-Month,Cash,Fiber Optic,583,11094.43,6,0,No
+CUST-0565,19,Female,Delhi,1,Basic,Month-to-Month,Credit Card,No Internet,321,292.89,7,1,Yes
+CUST-0566,31,Male,Chennai,67,Standard,Six-Month,Debit Card,Fiber Optic,558,35121.93,7,0,No
+CUST-0567,23,Female,Pune,54,Basic,Annual,Debit Card,Fiber Optic,279,15035.73,1,0,No
+CUST-0568,52,Male,Jaipur,27,Standard,Month-to-Month,Debit Card,Fiber Optic,587,15100.71,7,1,Yes
+CUST-0569,28,Male,Mumbai,47,Standard,Month-to-Month,Net Banking,DSL,634,28085.3,7,1,Yes
+CUST-0570,65,Male,Lucknow,23,Basic,Month-to-Month,Net Banking,No Internet,278,5502.86,3,0,No
+CUST-0571,55,Female,Kolkata,26,Premium,Annual,UPI,Fiber Optic,977,22834.36,1,0,No
+CUST-0572,44,Male,Kolkata,29,Basic,Six-Month,Cash,DSL,262,7473.19,2,1,Yes
+CUST-0573,57,Female,Bangalore,50,Standard,Month-to-Month,Net Banking,No Internet,598,28249.61,4,1,Yes
+CUST-0574,26,Male,Kanpur,8,Standard,Month-to-Month,Credit Card,DSL,666,4863.04,5,1,Yes
+CUST-0575,36,Male,Kanpur,22,Premium,Annual,Debit Card,Fiber Optic,1054,22690.53,7,0,No
+CUST-0576,31,Female,Jaipur,36,Basic,Annual,Net Banking,No Internet,312,9964.75,6,0,No
+CUST-0577,55,Male,Kanpur,1,Standard,Month-to-Month,Credit Card,DSL,678,579.72,8,1,Yes
+CUST-0578,62,Male,Jaipur,64,Basic,Month-to-Month,Cash,Fiber Optic,353,22422.34,2,1,Yes
+CUST-0579,33,Male,Mumbai,62,Premium,Six-Month,Debit Card,No Internet,1066,64683.47,0,0,No
+CUST-0580,47,Male,Kolkata,24,Standard,Annual,Net Banking,No Internet,549,12900.06,1,0,No
+CUST-0581,62,Female,Lucknow,5,Standard,Six-Month,UPI,No Internet,687,3216.14,3,0,No
+CUST-0582,23,Female,Mumbai,66,Premium,Six-Month,Credit Card,Fiber Optic,1047,62526.16,0,0,No
+CUST-0583,29,Male,Lucknow,27,Basic,Six-Month,Debit Card,No Internet,278,7110.85,3,0,No
+CUST-0584,32,Female,Pune,35,Premium,Annual,Net Banking,DSL,962,28939.55,5,0,No
+CUST-0585,50,Male,Jaipur,69,Premium,Annual,UPI,DSL,1043,69806.95,1,0,No
+CUST-0586,47,Male,Delhi,51,Basic,Six-Month,Credit Card,Fiber Optic,291,13229.14,2,0,No
+CUST-0587,31,Male,Chennai,54,Premium,Annual,Debit Card,DSL,1037,51127.27,0,0,No
+CUST-0588,22,Male,Hyderabad,67,Premium,Six-Month,Net Banking,No Internet,1036,65827.85,5,0,No
+CUST-0589,60,Female,Jaipur,39,Premium,Month-to-Month,UPI,Fiber Optic,1015,34993.82,5,0,No
+CUST-0590,21,Male,Pune,37,Standard,Month-to-Month,Cash,Fiber Optic,686,22660.72,2,0,No
+CUST-0591,62,Male,Bangalore,31,Basic,Month-to-Month,UPI,No Internet,281,7980.44,5,1,Yes
+CUST-0592,53,Male,Pune,45,Basic,Six-Month,Net Banking,No Internet,290,12137.11,1,0,No
+CUST-0593,43,Female,Bangalore,59,Standard,Month-to-Month,Credit Card,No Internet,688,40443.44,5,0,No
+CUST-0594,36,Female,Chennai,19,Premium,Annual,Net Banking,DSL,977,17815.77,0,0,No
+CUST-0595,53,Male,Chennai,4,Standard,Annual,Debit Card,DSL,640,2211.51,0,0,No
+CUST-0596,30,Male,Chennai,26,Basic,Month-to-Month,Cash,DSL,271,7020.46,6,1,Yes
+CUST-0597,38,Male,Pune,51,Basic,Annual,Net Banking,DSL,347,16032.15,4,0,No
+CUST-0598,37,Female,Lucknow,12,Basic,Annual,Net Banking,No Internet,355,4134.56,4,0,No
+CUST-0599,64,Female,Kolkata,18,Premium,Annual,Credit Card,Fiber Optic,1002,16150.96,8,0,No
+CUST-0600,22,Female,Delhi,1,Standard,Annual,UPI,DSL,593,553.49,2,0,No
+CUST-0601,42,Female,Lucknow,63,Basic,Six-Month,Cash,DSL,375,22063.2,7,1,Yes
+CUST-0602,18,Male,Chennai,39,Premium,Annual,Net Banking,Fiber Optic,1022,36373.36,7,0,No
+CUST-0603,59,Male,Mumbai,16,Standard,Six-Month,Credit Card,No Internet,641,9611.51,6,0,No
+CUST-0604,58,Female,Delhi,48,Premium,Annual,Cash,Fiber Optic,1015,42602.09,0,0,No
+CUST-0605,47,Male,Pune,21,Basic,Six-Month,UPI,DSL,340,6121.17,4,0,No
+CUST-0606,22,Male,Bangalore,13,Premium,Month-to-Month,Cash,DSL,1029,13029.51,4,1,Yes
+CUST-0607,62,Female,Delhi,69,Premium,Six-Month,Debit Card,Fiber Optic,984,62988.86,5,0,No
+CUST-0608,44,Female,Bangalore,14,Basic,Month-to-Month,Cash,Fiber Optic,297,4030.21,8,1,Yes
+CUST-0609,51,Male,Kolkata,59,Basic,Month-to-Month,Debit Card,Fiber Optic,371,19748.95,5,1,Yes
+CUST-0610,46,Female,Bangalore,39,Basic,Annual,Credit Card,Fiber Optic,281,10723.63,2,0,No
+CUST-0611,37,Male,Hyderabad,17,Basic,Six-Month,Credit Card,Fiber Optic,253,4155.64,6,1,Yes
+CUST-0612,24,Male,Lucknow,8,Standard,Month-to-Month,UPI,Fiber Optic,565,4046.52,0,0,No
+CUST-0613,25,Male,Kanpur,26,Basic,Annual,UPI,Fiber Optic,272,6165.61,4,0,No
+CUST-0614,40,Female,Bangalore,65,Premium,Annual,Debit Card,No Internet,1094,61172.42,0,0,No
+CUST-0615,63,Male,Chennai,22,Premium,Month-to-Month,Credit Card,Fiber Optic,1078,23187.0,7,1,Yes
+CUST-0616,55,Male,Jaipur,14,Basic,Six-Month,Net Banking,DSL,303,3932.92,6,1,Yes
+CUST-0617,38,Male,Jaipur,15,Premium,Month-to-Month,Net Banking,DSL,1022,14311.63,0,1,Yes
+CUST-0618,49,Male,Kolkata,37,Standard,Annual,UPI,No Internet,662,21649.78,6,0,No
+CUST-0619,45,Male,Delhi,61,Premium,Six-Month,Debit Card,Fiber Optic,1074,62291.65,6,0,No
+CUST-0620,60,Male,Delhi,19,Standard,Six-Month,Cash,Fiber Optic,592,9669.98,3,0,No
+CUST-0621,56,Female,Delhi,30,Standard,Annual,Net Banking,DSL,697,19635.48,6,0,No
+CUST-0622,60,Female,Jaipur,66,Standard,Month-to-Month,Net Banking,Fiber Optic,580,33977.46,7,1,Yes
+CUST-0623,26,Male,Delhi,7,Basic,Six-Month,Credit Card,Fiber Optic,346,2278.35,5,1,Yes
+CUST-0624,57,Male,Delhi,67,Standard,Six-Month,Debit Card,DSL,676,41828.86,4,0,No
+CUST-0625,52,Male,Mumbai,56,Basic,Six-Month,Net Banking,DSL,345,17704.53,0,1,Yes
+CUST-0626,53,Female,Bangalore,63,Standard,Month-to-Month,UPI,No Internet,648,37685.38,1,0,No
+CUST-0627,49,Female,Jaipur,72,Basic,Annual,Credit Card,DSL,316,21027.48,6,0,No
+CUST-0628,40,Female,Pune,8,Basic,Annual,Credit Card,Fiber Optic,342,2468.78,0,0,No
+CUST-0629,58,Female,Kolkata,13,Standard,Six-Month,UPI,DSL,638,7120.13,3,0,No
+CUST-0630,59,Female,Kanpur,11,Premium,Month-to-Month,UPI,Fiber Optic,1035,9967.19,8,1,Yes
+CUST-0631,47,Female,Kanpur,66,Standard,Six-Month,Credit Card,No Internet,669,41425.21,5,0,No
+CUST-0632,42,Female,Kanpur,13,Standard,Month-to-Month,Debit Card,DSL,676,8132.55,5,1,Yes
+CUST-0633,37,Female,Kolkata,26,Standard,Annual,Credit Card,No Internet,603,14002.07,0,0,No
+CUST-0634,54,Female,Hyderabad,12,Premium,Annual,Credit Card,No Internet,1035,11066.28,8,0,No
+CUST-0635,31,Female,Delhi,39,Premium,Six-Month,Net Banking,No Internet,1087,38026.65,6,0,No
+CUST-0636,57,Female,Lucknow,24,Basic,Annual,Cash,Fiber Optic,396,8790.06,7,0,No
+CUST-0637,58,Female,Kanpur,8,Premium,Month-to-Month,UPI,DSL,986,6989.21,4,0,No
+CUST-0638,44,Female,Delhi,27,Standard,Six-Month,UPI,No Internet,590,14153.28,3,0,No
+CUST-0639,25,Male,Hyderabad,4,Basic,Six-Month,Net Banking,DSL,392,1565.95,6,0,No
+CUST-0640,20,Male,Bangalore,35,Basic,Month-to-Month,UPI,DSL,389,11932.16,0,0,No
+CUST-0641,49,Male,Mumbai,11,Standard,Annual,UPI,Fiber Optic,653,7071.78,1,0,No
+CUST-0642,64,Male,Hyderabad,15,Premium,Annual,Cash,Fiber Optic,1082,15412.54,8,0,No
+CUST-0643,23,Male,Kanpur,16,Standard,Six-Month,Cash,No Internet,648,10066.04,3,0,No
+CUST-0644,31,Male,Delhi,23,Basic,Six-Month,Net Banking,DSL,314,7073.48,0,0,No
+CUST-0645,41,Male,Pune,70,Standard,Six-Month,Debit Card,DSL,586,37100.53,5,0,No
+CUST-0646,19,Male,Mumbai,31,Standard,Annual,Net Banking,DSL,641,19582.35,1,0,No
+CUST-0647,33,Female,Kolkata,2,Standard,Six-Month,UPI,Fiber Optic,609,1089.64,2,0,No
+CUST-0648,58,Female,Kolkata,5,Standard,Month-to-Month,Net Banking,DSL,654,3233.95,5,1,Yes
+CUST-0649,24,Male,Chennai,65,Basic,Six-Month,Net Banking,No Internet,389,24290.49,7,0,No
+CUST-0650,21,Male,Jaipur,18,Basic,Six-Month,Debit Card,No Internet,327,5280.08,1,1,Yes
+CUST-0651,33,Male,Kanpur,53,Standard,Six-Month,Net Banking,No Internet,583,27472.36,5,0,No
+CUST-0652,30,Male,Kolkata,48,Basic,Six-Month,Net Banking,No Internet,306,12530.48,0,0,No
+CUST-0653,59,Male,Delhi,60,Basic,Six-Month,Debit Card,Fiber Optic,351,19853.27,4,1,Yes
+CUST-0654,41,Male,Kanpur,16,Basic,Annual,Cash,DSL,365,5688.68,7,1,Yes
+CUST-0655,63,Male,Hyderabad,35,Standard,Annual,Net Banking,DSL,582,18632.36,3,0,No
+CUST-0656,36,Male,Kolkata,24,Standard,Month-to-Month,Credit Card,DSL,616,13088.61,7,0,No
+CUST-0657,41,Female,Delhi,2,Standard,Month-to-Month,UPI,No Internet,650,1238.94,6,1,Yes
+CUST-0658,65,Female,Delhi,13,Premium,Month-to-Month,Credit Card,DSL,1009,12076.03,5,0,No
+CUST-0659,60,Male,Mumbai,33,Premium,Annual,Net Banking,DSL,1050,32941.38,2,0,No
+CUST-0660,53,Male,Kanpur,23,Standard,Month-to-Month,Cash,DSL,635,14337.5,2,1,Yes
+CUST-0661,63,Female,Bangalore,34,Basic,Six-Month,Credit Card,Fiber Optic,376,12537.93,4,0,No
+CUST-0662,45,Female,Chennai,34,Premium,Six-Month,Net Banking,Fiber Optic,1029,33605.12,7,0,No
+CUST-0663,27,Female,Mumbai,25,Basic,Month-to-Month,Debit Card,Fiber Optic,258,5937.46,2,0,No
+CUST-0664,45,Male,Jaipur,6,Standard,Six-Month,Cash,DSL,666,3692.1,2,1,Yes
+CUST-0665,23,Male,Chennai,24,Basic,Annual,Cash,DSL,393,9277.64,3,0,No
+CUST-0666,18,Male,Kolkata,10,Basic,Six-Month,Credit Card,DSL,255,2276.24,1,0,No
+CUST-0667,55,Male,Pune,20,Basic,Month-to-Month,Net Banking,No Internet,371,6812.36,4,1,Yes
+CUST-0668,18,Female,Mumbai,58,Standard,Annual,Cash,Fiber Optic,603,34256.75,4,0,No
+CUST-0669,21,Male,Lucknow,49,Basic,Six-Month,UPI,Fiber Optic,310,15110.36,6,1,Yes
+CUST-0670,31,Male,Kolkata,52,Standard,Annual,Debit Card,Fiber Optic,625,30017.87,6,0,No
+CUST-0671,37,Male,Pune,13,Standard,Annual,Debit Card,DSL,663,8470.86,7,0,No
+CUST-0672,56,Female,Delhi,55,Standard,Annual,Debit Card,DSL,658,31266.07,8,0,No
+CUST-0673,47,Male,Bangalore,64,Premium,Annual,Cash,Fiber Optic,1023,60249.49,1,0,No
+CUST-0674,48,Female,Bangalore,17,Premium,Six-Month,Debit Card,No Internet,1058,16085.28,0,0,No
+CUST-0675,20,Male,Lucknow,55,Standard,Month-to-Month,Net Banking,No Internet,694,37098.33,5,1,Yes
+CUST-0676,23,Male,Delhi,60,Basic,Month-to-Month,Net Banking,Fiber Optic,270,14781.49,4,1,Yes
+CUST-0677,64,Female,Jaipur,34,Standard,Month-to-Month,Debit Card,Fiber Optic,569,18611.9,4,0,No
+CUST-0678,24,Female,Lucknow,3,Basic,Six-Month,Credit Card,Fiber Optic,292,830.77,7,0,No
+CUST-0679,60,Female,Chennai,47,Premium,Annual,Net Banking,DSL,971,39647.76,0,0,No
+CUST-0680,19,Male,Mumbai,27,Standard,Annual,Debit Card,No Internet,610,15076.12,8,1,Yes
+CUST-0681,37,Female,Bangalore,61,Standard,Month-to-Month,Credit Card,Fiber Optic,588,34462.59,7,0,No
+CUST-0682,48,Male,Jaipur,32,Basic,Six-Month,Cash,DSL,262,7546.25,1,0,No
+CUST-0683,63,Female,Kolkata,64,Premium,Annual,Cash,No Internet,1090,69749.81,0,0,No
+CUST-0684,49,Female,Hyderabad,8,Premium,Month-to-Month,Net Banking,No Internet,1029,7680.36,4,0,No
+CUST-0685,44,Female,Delhi,64,Premium,Annual,UPI,DSL,1060,57875.73,4,0,No
+CUST-0686,48,Female,Jaipur,30,Premium,Month-to-Month,Cash,No Internet,1035,30685.48,7,1,Yes
+CUST-0687,36,Female,Kolkata,47,Standard,Month-to-Month,Cash,Fiber Optic,621,27832.86,1,0,No
+CUST-0688,26,Male,Hyderabad,21,Premium,Six-Month,Credit Card,DSL,1075,20216.99,3,0,No
+CUST-0689,19,Female,Chennai,46,Premium,Month-to-Month,Debit Card,No Internet,957,42746.35,5,0,No
+CUST-0690,57,Male,Delhi,72,Basic,Six-Month,UPI,DSL,339,23563.63,8,1,Yes
+CUST-0691,27,Male,Mumbai,57,Standard,Month-to-Month,Credit Card,No Internet,575,31907.82,0,0,No
+CUST-0692,28,Male,Hyderabad,47,Basic,Annual,UPI,No Internet,362,16406.51,7,0,No
+CUST-0693,24,Male,Pune,43,Basic,Month-to-Month,Debit Card,DSL,355,14736.57,0,1,Yes
+CUST-0694,48,Female,Chennai,65,Basic,Month-to-Month,UPI,DSL,355,20862.03,3,1,Yes
+CUST-0695,51,Female,Hyderabad,18,Standard,Six-Month,Net Banking,DSL,681,11880.34,5,0,No
+CUST-0696,46,Male,Mumbai,67,Basic,Month-to-Month,UPI,DSL,351,23453.31,2,0,No
+CUST-0697,43,Male,Bangalore,8,Premium,Annual,Cash,DSL,1056,7690.22,8,0,No
+CUST-0698,64,Female,Pune,2,Standard,Annual,Cash,Fiber Optic,652,1195.67,3,0,No
+CUST-0699,57,Female,Pune,52,Basic,Six-Month,Credit Card,Fiber Optic,386,18068.29,2,0,No
+CUST-0700,52,Female,Hyderabad,12,Premium,Annual,UPI,No Internet,1036,11978.94,2,1,Yes
+CUST-0701,52,Female,Hyderabad,39,Premium,Six-Month,Cash,Fiber Optic,964,36702.63,4,0,No
+CUST-0702,40,Male,Mumbai,16,Standard,Six-Month,Cash,No Internet,550,8078.15,3,0,No
+CUST-0703,55,Male,Pune,39,Standard,Annual,Cash,No Internet,584,21800.11,8,0,No
+CUST-0704,24,Female,Lucknow,25,Standard,Six-Month,Credit Card,Fiber Optic,657,16002.31,1,1,Yes
+CUST-0705,45,Male,Jaipur,28,Standard,Month-to-Month,UPI,No Internet,683,17410.74,8,1,Yes
+CUST-0706,43,Female,Kanpur,64,Premium,Six-Month,Net Banking,No Internet,1074,65969.89,6,0,No
+CUST-0707,27,Male,Jaipur,59,Basic,Annual,Cash,No Internet,279,15706.6,7,0,No
+CUST-0708,65,Male,Lucknow,48,Basic,Annual,Net Banking,Fiber Optic,279,12125.62,4,1,Yes
+CUST-0709,27,Male,Pune,40,Standard,Six-Month,UPI,DSL,556,21543.46,2,0,No
+CUST-0710,44,Male,Chennai,37,Basic,Month-to-Month,Net Banking,Fiber Optic,280,9656.87,1,0,No
+CUST-0711,44,Female,Kanpur,40,Premium,Six-Month,UPI,DSL,1070,41737.23,2,0,No
+CUST-0712,50,Female,Jaipur,58,Basic,Annual,UPI,Fiber Optic,353,18592.14,6,0,No
+CUST-0713,20,Female,Chennai,12,Basic,Annual,Credit Card,No Internet,328,3676.84,1,0,No
+CUST-0714,23,Male,Kanpur,70,Premium,Month-to-Month,Cash,No Internet,997,67178.72,8,0,No
+CUST-0715,25,Male,Mumbai,36,Basic,Month-to-Month,Cash,DSL,270,9438.49,5,1,Yes
+CUST-0716,20,Female,Mumbai,44,Standard,Month-to-Month,Net Banking,Fiber Optic,684,27014.39,4,1,Yes
+CUST-0717,24,Male,Chennai,19,Basic,Six-Month,Credit Card,Fiber Optic,327,6168.42,2,1,Yes
+CUST-0718,38,Male,Mumbai,8,Standard,Six-Month,Credit Card,DSL,585,4267.8,5,1,Yes
+CUST-0719,25,Male,Hyderabad,31,Premium,Annual,Debit Card,DSL,1079,32206.65,6,0,No
+CUST-0720,35,Male,Pune,60,Premium,Six-Month,Credit Card,DSL,956,52262.08,3,0,No
+CUST-0721,19,Female,Lucknow,13,Basic,Annual,Debit Card,DSL,394,4666.2,1,0,No
+CUST-0722,50,Male,Bangalore,48,Premium,Month-to-Month,Debit Card,No Internet,1057,50441.87,8,0,No
+CUST-0723,18,Female,Kanpur,38,Premium,Month-to-Month,Credit Card,Fiber Optic,1072,36295.59,4,0,No
+CUST-0724,42,Female,Hyderabad,66,Standard,Month-to-Month,Debit Card,No Internet,685,42247.04,4,1,Yes
+CUST-0725,62,Male,Bangalore,72,Standard,Six-Month,Debit Card,No Internet,678,48504.19,5,0,No
+CUST-0726,39,Female,Jaipur,35,Basic,Annual,UPI,DSL,302,9713.51,5,1,Yes
+CUST-0727,62,Male,Mumbai,61,Basic,Month-to-Month,Debit Card,DSL,391,23476.31,7,0,No
+CUST-0728,52,Male,Delhi,69,Basic,Annual,Net Banking,No Internet,280,17444.98,6,0,No
+CUST-0729,40,Female,Bangalore,2,Basic,Six-Month,UPI,Fiber Optic,362,616.42,0,0,No
+CUST-0730,61,Female,Hyderabad,12,Premium,Annual,UPI,No Internet,1005,10674.77,7,0,No
+CUST-0731,20,Female,Jaipur,27,Basic,Month-to-Month,Net Banking,Fiber Optic,320,8081.56,7,1,Yes
+CUST-0732,30,Male,Delhi,17,Premium,Month-to-Month,Debit Card,DSL,1094,18194.83,8,0,No
+CUST-0733,35,Male,Mumbai,69,Premium,Six-Month,Cash,DSL,949,64870.95,0,0,No
+CUST-0734,38,Female,Kolkata,36,Basic,Annual,Cash,DSL,375,12206.98,0,0,No
+CUST-0735,32,Male,Chennai,54,Premium,Six-Month,UPI,Fiber Optic,1049,49802.67,1,0,No
+CUST-0736,19,Male,Kolkata,10,Basic,Month-to-Month,Debit Card,DSL,328,2818.92,1,1,Yes
+CUST-0737,45,Male,Kanpur,43,Standard,Month-to-Month,Credit Card,DSL,610,26067.91,0,0,No
+CUST-0738,51,Male,Delhi,57,Basic,Annual,Net Banking,No Internet,280,13770.77,0,0,No
+CUST-0739,42,Female,Delhi,17,Basic,Six-Month,Credit Card,DSL,359,5247.78,0,0,No
+CUST-0740,36,Female,Kolkata,13,Premium,Six-Month,Debit Card,No Internet,951,11349.38,7,0,No
+CUST-0741,57,Male,Pune,4,Standard,Annual,UPI,No Internet,598,2071.95,0,0,No
+CUST-0742,22,Male,Kanpur,17,Premium,Annual,UPI,DSL,1056,16555.51,7,0,No
+CUST-0743,26,Male,Mumbai,17,Standard,Annual,Net Banking,No Internet,640,9755.86,8,0,No
+CUST-0744,27,Female,Chennai,44,Standard,Six-Month,Credit Card,No Internet,699,29176.73,2,1,Yes
+CUST-0745,50,Male,Kolkata,45,Basic,Month-to-Month,Debit Card,Fiber Optic,336,13281.46,7,0,No
+CUST-0746,47,Female,Kanpur,43,Premium,Six-Month,Net Banking,DSL,990,36854.01,0,0,No
+CUST-0747,18,Male,Hyderabad,60,Premium,Month-to-Month,Debit Card,DSL,1033,60188.2,6,1,Yes
+CUST-0748,29,Male,Pune,2,Basic,Six-Month,Credit Card,No Internet,278,484.48,7,1,Yes
+CUST-0749,55,Female,Mumbai,4,Basic,Month-to-Month,UPI,Fiber Optic,305,1199.02,2,1,Yes
+CUST-0750,53,Male,Bangalore,26,Basic,Month-to-Month,UPI,Fiber Optic,254,6437.03,2,1,Yes
+CUST-0751,25,Female,Hyderabad,40,Standard,Month-to-Month,UPI,DSL,592,23471.01,6,0,No
+CUST-0752,22,Male,Bangalore,17,Basic,Month-to-Month,Cash,DSL,344,5249.71,6,0,No
+CUST-0753,33,Male,Kanpur,25,Premium,Six-Month,Debit Card,DSL,1012,21707.12,4,0,No
+CUST-0754,50,Female,Hyderabad,11,Standard,Annual,Cash,Fiber Optic,591,6021.82,8,0,No
+CUST-0755,51,Female,Bangalore,42,Premium,Six-Month,Cash,No Internet,1072,43103.61,7,0,No
+CUST-0756,55,Female,Kanpur,5,Basic,Month-to-Month,Debit Card,DSL,309,1405.0,4,1,Yes
+CUST-0757,42,Male,Pune,33,Premium,Month-to-Month,Debit Card,Fiber Optic,1024,30976.31,5,1,Yes
+CUST-0758,20,Female,Lucknow,44,Standard,Six-Month,Net Banking,DSL,653,26006.1,7,0,No
+CUST-0759,42,Male,Bangalore,57,Basic,Six-Month,Credit Card,DSL,270,13761.39,8,0,No
+CUST-0760,59,Male,Chennai,30,Basic,Month-to-Month,Credit Card,DSL,258,7212.94,5,1,Yes
+CUST-0761,39,Female,Chennai,36,Basic,Annual,Cash,Fiber Optic,388,13784.42,0,0,No
+CUST-0762,36,Female,Kolkata,52,Premium,Annual,Credit Card,DSL,1080,56069.65,2,0,No
+CUST-0763,32,Male,Hyderabad,61,Basic,Annual,Cash,No Internet,368,21513.64,7,0,No
+CUST-0764,23,Female,Hyderabad,55,Premium,Six-Month,Debit Card,DSL,1064,57229.14,0,0,No
+CUST-0765,54,Male,Chennai,2,Standard,Annual,UPI,DSL,606,1106.4,6,0,No
+CUST-0766,62,Female,Pune,3,Premium,Month-to-Month,Debit Card,Fiber Optic,1033,2898.27,6,0,No
+CUST-0767,31,Female,Delhi,69,Standard,Month-to-Month,Net Banking,Fiber Optic,633,40856.66,7,0,No
+CUST-0768,37,Male,Bangalore,14,Premium,Annual,Debit Card,Fiber Optic,1074,12841.13,3,0,No
+CUST-0769,42,Female,Hyderabad,30,Standard,Annual,Cash,Fiber Optic,665,17129.43,8,1,Yes
+CUST-0770,38,Female,Kolkata,21,Basic,Month-to-Month,Cash,DSL,371,7490.82,6,0,No
+CUST-0771,31,Male,Hyderabad,40,Standard,Annual,Net Banking,Fiber Optic,696,27585.91,3,0,No
+CUST-0772,61,Female,Chennai,26,Basic,Month-to-Month,Net Banking,Fiber Optic,351,8585.08,3,1,Yes
+CUST-0773,54,Female,Jaipur,60,Premium,Month-to-Month,Credit Card,DSL,1065,57638.9,4,0,No
+CUST-0774,29,Female,Hyderabad,23,Premium,Annual,Net Banking,DSL,1047,23758.92,2,0,No
+CUST-0775,24,Female,Mumbai,31,Basic,Six-Month,Cash,DSL,266,7872.51,3,0,No
+CUST-0776,44,Male,Pune,10,Basic,Annual,UPI,DSL,364,3184.0,3,0,No
+CUST-0777,47,Male,Delhi,60,Standard,Six-Month,Net Banking,Fiber Optic,650,33370.98,4,0,No
+CUST-0778,26,Female,Jaipur,63,Standard,Month-to-Month,Credit Card,No Internet,611,36839.23,7,1,Yes
+CUST-0779,35,Male,Bangalore,3,Premium,Month-to-Month,Debit Card,DSL,980,2734.78,6,1,Yes
+CUST-0780,60,Male,Chennai,20,Standard,Six-Month,Debit Card,Fiber Optic,557,10960.68,8,1,Yes
+CUST-0781,62,Male,Lucknow,14,Standard,Annual,UPI,DSL,562,7393.8,0,0,No
+CUST-0782,30,Male,Pune,31,Basic,Month-to-Month,Credit Card,DSL,256,7923.25,5,0,No
+CUST-0783,61,Male,Hyderabad,13,Premium,Month-to-Month,Debit Card,Fiber Optic,1055,12712.09,5,1,Yes
+CUST-0784,58,Male,Kanpur,27,Premium,Six-Month,Net Banking,Fiber Optic,1008,24006.34,5,0,No
+CUST-0785,18,Female,Pune,2,Standard,Month-to-Month,Net Banking,Fiber Optic,565,1072.02,4,0,No
+CUST-0786,41,Male,Delhi,28,Standard,Six-Month,Cash,DSL,575,15405.76,2,0,No
+CUST-0787,24,Female,Kolkata,18,Standard,Month-to-Month,UPI,No Internet,672,10404.1,0,0,No
+CUST-0788,55,Female,Kolkata,66,Premium,Annual,Debit Card,No Internet,1099,69320.34,0,0,No
+CUST-0789,57,Male,Chennai,31,Premium,Six-Month,Debit Card,No Internet,969,25803.15,5,0,No
+CUST-0790,30,Male,Kolkata,27,Premium,Month-to-Month,Debit Card,No Internet,1062,27552.51,5,1,Yes
+CUST-0791,38,Male,Lucknow,54,Premium,Six-Month,Credit Card,Fiber Optic,1033,50282.41,3,0,No
+CUST-0792,60,Male,Hyderabad,49,Premium,Six-Month,Debit Card,DSL,950,40018.69,7,1,Yes
+CUST-0793,30,Male,Bangalore,27,Basic,Month-to-Month,Debit Card,No Internet,389,10237.1,3,1,Yes
+CUST-0794,23,Female,Jaipur,40,Basic,Annual,Debit Card,Fiber Optic,357,12515.92,3,0,No
+CUST-0795,54,Female,Hyderabad,35,Standard,Month-to-Month,UPI,DSL,645,19756.85,7,1,Yes
+CUST-0796,57,Female,Bangalore,62,Basic,Six-Month,Net Banking,Fiber Optic,325,18926.44,2,0,No
+CUST-0797,29,Female,Kolkata,60,Standard,Six-Month,UPI,DSL,692,39066.33,1,0,No
+CUST-0798,63,Female,Hyderabad,20,Basic,Month-to-Month,Credit Card,No Internet,344,6355.18,6,0,No
+CUST-0799,65,Female,Kolkata,63,Standard,Annual,Cash,Fiber Optic,653,40429.35,1,0,No
+CUST-0800,54,Male,Hyderabad,56,Standard,Annual,UPI,No Internet,674,35677.4,5,0,No
+CUST-0801,59,Female,Kolkata,32,Basic,Six-Month,Credit Card,DSL,256,7820.25,2,1,Yes
+CUST-0802,47,Male,Chennai,32,Premium,Annual,Debit Card,Fiber Optic,978,30220.85,6,0,No
+CUST-0803,55,Male,Lucknow,25,Standard,Month-to-Month,Net Banking,DSL,626,14477.77,8,0,No
+CUST-0804,42,Female,Kolkata,12,Basic,Annual,Cash,DSL,285,3045.01,3,0,No
+CUST-0805,43,Female,Mumbai,22,Standard,Month-to-Month,Credit Card,Fiber Optic,655,13383.21,4,0,No
+CUST-0806,28,Male,Pune,24,Premium,Month-to-Month,Debit Card,DSL,995,22098.36,1,0,No
+CUST-0807,31,Male,Hyderabad,8,Premium,Month-to-Month,Debit Card,DSL,1053,7717.31,1,0,No
+CUST-0808,28,Male,Chennai,11,Standard,Month-to-Month,UPI,Fiber Optic,636,5977.73,3,0,No
+CUST-0809,61,Male,Mumbai,8,Standard,Month-to-Month,Cash,Fiber Optic,573,4041.53,0,1,Yes
+CUST-0810,51,Female,Jaipur,61,Standard,Annual,Net Banking,DSL,643,37351.24,5,0,No
+CUST-0811,33,Female,Kolkata,49,Premium,Month-to-Month,UPI,DSL,974,40589.18,6,0,No
+CUST-0812,26,Male,Kanpur,16,Premium,Six-Month,Debit Card,DSL,1064,16049.42,7,0,No
+CUST-0813,60,Male,Mumbai,42,Basic,Annual,UPI,Fiber Optic,332,13270.36,3,0,No
+CUST-0814,43,Male,Pune,55,Standard,Annual,Credit Card,No Internet,647,31815.82,3,0,No
+CUST-0815,51,Male,Bangalore,64,Basic,Six-Month,Cash,DSL,292,18397.61,1,0,No
+CUST-0816,52,Male,Hyderabad,28,Basic,Annual,Credit Card,Fiber Optic,360,10069.96,0,0,No
+CUST-0817,38,Female,Chennai,29,Premium,Six-Month,Net Banking,No Internet,980,26993.93,8,0,No
+CUST-0818,49,Male,Pune,29,Premium,Annual,Credit Card,No Internet,1036,27236.43,6,0,No
+CUST-0819,53,Female,Hyderabad,29,Standard,Month-to-Month,UPI,Fiber Optic,577,14446.79,3,0,No
+CUST-0820,25,Female,Bangalore,41,Standard,Annual,Credit Card,DSL,564,21702.08,3,0,No
+CUST-0821,45,Female,Pune,17,Premium,Annual,Cash,No Internet,1005,14795.4,0,0,No
+CUST-0822,47,Female,Bangalore,38,Basic,Six-Month,Net Banking,Fiber Optic,321,10635.2,0,0,No
+CUST-0823,37,Male,Chennai,62,Premium,Month-to-Month,Net Banking,DSL,1045,55643.07,5,1,Yes
+CUST-0824,63,Male,Hyderabad,7,Basic,Six-Month,Net Banking,DSL,289,2020.29,8,1,Yes
+CUST-0825,45,Female,Pune,51,Standard,Month-to-Month,Cash,No Internet,621,28261.76,3,0,No
+CUST-0826,53,Female,Delhi,17,Standard,Annual,Credit Card,No Internet,626,9776.06,2,0,No
+CUST-0827,46,Female,Chennai,19,Basic,Month-to-Month,Debit Card,No Internet,251,4312.77,1,0,No
+CUST-0828,27,Female,Kolkata,22,Basic,Month-to-Month,UPI,DSL,294,6414.7,1,0,No
+CUST-0829,59,Female,Kanpur,56,Basic,Annual,Net Banking,Fiber Optic,257,12489.67,6,0,No
+CUST-0830,62,Male,Kolkata,12,Standard,Annual,Net Banking,DSL,662,7190.1,1,0,No
+CUST-0831,25,Female,Lucknow,29,Basic,Annual,Cash,No Internet,371,9586.9,1,0,No
+CUST-0832,29,Female,Jaipur,56,Standard,Annual,Debit Card,Fiber Optic,632,30420.3,8,0,No
+CUST-0833,62,Male,Kolkata,72,Premium,Annual,Net Banking,Fiber Optic,1081,75930.69,8,0,No
+CUST-0834,59,Male,Hyderabad,16,Basic,Annual,Debit Card,Fiber Optic,391,5737.28,5,1,Yes
+CUST-0835,26,Male,Bangalore,12,Premium,Six-Month,Credit Card,Fiber Optic,980,10888.85,5,0,No
+CUST-0836,28,Female,Mumbai,32,Standard,Month-to-Month,Cash,DSL,685,20094.9,7,0,No
+CUST-0837,51,Female,Kanpur,69,Premium,Month-to-Month,Credit Card,No Internet,960,58659.83,3,1,Yes
+CUST-0838,31,Male,Kanpur,71,Basic,Annual,UPI,DSL,281,19140.3,6,0,No
+CUST-0839,34,Female,Kolkata,21,Standard,Six-Month,Credit Card,DSL,657,13673.24,2,0,No
+CUST-0840,22,Female,Hyderabad,48,Premium,Annual,Cash,No Internet,990,43383.53,2,0,No
+CUST-0841,45,Female,Mumbai,32,Basic,Six-Month,Credit Card,No Internet,277,8443.82,6,1,Yes
+CUST-0842,58,Male,Pune,43,Standard,Month-to-Month,Debit Card,DSL,551,20487.15,3,0,No
+CUST-0843,24,Male,Bangalore,68,Premium,Six-Month,Cash,DSL,973,61489.12,4,0,No
+CUST-0844,56,Male,Mumbai,22,Standard,Six-Month,Debit Card,DSL,685,14056.55,6,0,No
+CUST-0845,26,Female,Mumbai,66,Premium,Month-to-Month,Debit Card,Fiber Optic,1045,64496.2,4,1,Yes
+CUST-0846,64,Female,Hyderabad,54,Premium,Six-Month,Debit Card,DSL,1039,54409.93,8,0,No
+CUST-0847,45,Male,Chennai,12,Standard,Six-Month,UPI,Fiber Optic,569,5882.35,3,0,No
+CUST-0848,28,Male,Delhi,37,Premium,Six-Month,Credit Card,DSL,1079,39518.43,2,0,No
+CUST-0849,50,Male,Kolkata,2,Premium,Month-to-Month,Credit Card,No Internet,1057,2019.69,5,1,Yes
+CUST-0850,65,Male,Kanpur,58,Basic,Annual,Cash,Fiber Optic,293,14636.39,2,0,No
+CUST-0851,21,Female,Jaipur,49,Basic,Six-Month,Credit Card,DSL,312,14902.11,1,0,No
+CUST-0852,48,Female,Chennai,28,Basic,Annual,Cash,DSL,304,8413.76,8,0,No
+CUST-0853,20,Female,Kanpur,63,Basic,Six-Month,Credit Card,No Internet,366,20735.66,5,1,Yes
+CUST-0854,40,Male,Kolkata,46,Basic,Month-to-Month,Net Banking,DSL,299,11865.73,8,0,No
+CUST-0855,44,Male,Jaipur,1,Basic,Annual,UPI,Fiber Optic,369,335.53,4,0,No
+CUST-0856,29,Female,Delhi,57,Premium,Six-Month,Debit Card,Fiber Optic,1039,56976.3,0,0,No
+CUST-0857,63,Male,Delhi,25,Standard,Month-to-Month,Debit Card,DSL,656,15770.05,0,1,Yes
+CUST-0858,30,Female,Chennai,16,Standard,Six-Month,Cash,DSL,581,8354.62,6,0,No
+CUST-0859,65,Female,Bangalore,15,Basic,Month-to-Month,Debit Card,Fiber Optic,337,4675.88,3,1,Yes
+CUST-0860,39,Female,Kanpur,2,Standard,Six-Month,UPI,DSL,673,1160.78,6,1,Yes
+CUST-0861,27,Male,Hyderabad,36,Basic,Six-Month,Debit Card,No Internet,358,11338.37,1,0,No
+CUST-0862,50,Male,Hyderabad,20,Basic,Month-to-Month,Debit Card,DSL,258,4597.97,3,0,No
+CUST-0863,45,Male,Kanpur,26,Basic,Month-to-Month,Net Banking,DSL,383,8922.04,3,1,Yes
+CUST-0864,45,Female,Mumbai,66,Standard,Annual,Credit Card,DSL,577,33907.71,4,0,No
+CUST-0865,63,Female,Hyderabad,41,Basic,Month-to-Month,Credit Card,Fiber Optic,262,10194.85,5,1,Yes
+CUST-0866,48,Female,Kanpur,13,Standard,Month-to-Month,UPI,DSL,642,7512.59,1,1,Yes
+CUST-0867,18,Male,Pune,47,Premium,Six-Month,Cash,No Internet,1044,43461.38,4,0,No
+CUST-0868,42,Male,Delhi,17,Premium,Annual,Cash,Fiber Optic,959,15291.96,3,0,No
+CUST-0869,46,Male,Delhi,70,Premium,Six-Month,UPI,No Internet,1070,74783.66,3,0,No
+CUST-0870,27,Male,Bangalore,25,Standard,Annual,UPI,No Internet,637,15673.97,7,0,No
+CUST-0871,25,Female,Delhi,62,Standard,Annual,Cash,Fiber Optic,591,34438.83,2,0,No
+CUST-0872,54,Male,Hyderabad,51,Standard,Annual,Cash,No Internet,568,25342.01,8,0,No
+CUST-0873,42,Female,Kanpur,35,Basic,Month-to-Month,Credit Card,Fiber Optic,395,12202.93,0,0,No
+CUST-0874,50,Female,Lucknow,68,Standard,Six-Month,Debit Card,DSL,617,39137.51,2,0,No
+CUST-0875,52,Male,Chennai,6,Premium,Month-to-Month,UPI,Fiber Optic,1018,5991.99,0,0,No
+CUST-0876,33,Male,Lucknow,15,Basic,Annual,UPI,No Internet,343,4623.73,8,1,Yes
+CUST-0877,26,Female,Kanpur,38,Standard,Month-to-Month,Credit Card,DSL,605,22060.55,4,1,Yes
+CUST-0878,19,Male,Kolkata,33,Premium,Annual,Cash,No Internet,1001,32125.49,3,0,No
+CUST-0879,31,Female,Bangalore,58,Basic,Annual,Net Banking,DSL,286,16344.57,1,0,No
+CUST-0880,47,Male,Bangalore,25,Premium,Six-Month,Debit Card,No Internet,1021,21776.83,2,0,No
+CUST-0881,43,Male,Delhi,19,Basic,Six-Month,Debit Card,DSL,352,5785.35,8,1,Yes
+CUST-0882,18,Male,Kolkata,50,Basic,Month-to-Month,Credit Card,No Internet,260,11307.75,1,1,Yes
+CUST-0883,58,Male,Mumbai,14,Premium,Annual,UPI,No Internet,970,11955.13,7,0,No
+CUST-0884,46,Male,Chennai,43,Standard,Month-to-Month,Debit Card,Fiber Optic,688,28217.4,8,1,Yes
+CUST-0885,20,Male,Lucknow,38,Basic,Annual,Net Banking,Fiber Optic,249,9337.34,0,0,No
+CUST-0886,42,Male,Pune,37,Basic,Annual,Net Banking,No Internet,277,9467.75,1,0,No
+CUST-0887,36,Female,Delhi,43,Basic,Six-Month,Credit Card,Fiber Optic,287,10819.48,8,0,No
+CUST-0888,29,Female,Bangalore,39,Premium,Six-Month,UPI,Fiber Optic,1018,39203.15,5,0,No
+CUST-0889,63,Male,Mumbai,20,Premium,Month-to-Month,UPI,Fiber Optic,1048,19220.41,7,0,No
+CUST-0890,25,Female,Chennai,19,Basic,Six-Month,Debit Card,Fiber Optic,347,5952.76,7,0,No
+CUST-0891,62,Female,Kanpur,43,Basic,Annual,Debit Card,DSL,356,14273.19,8,0,No
+CUST-0892,52,Male,Kolkata,11,Premium,Annual,Net Banking,No Internet,1096,11651.99,3,0,No
+CUST-0893,33,Female,Mumbai,27,Basic,Six-Month,Cash,DSL,283,7550.34,0,0,No
+CUST-0894,41,Male,Chennai,59,Basic,Annual,Net Banking,Fiber Optic,302,17357.82,0,0,No
+CUST-0895,25,Male,Kolkata,4,Premium,Six-Month,UPI,Fiber Optic,976,3706.5,1,0,No
+CUST-0896,56,Male,Mumbai,19,Standard,Month-to-Month,Credit Card,Fiber Optic,568,9193.4,6,1,Yes
+CUST-0897,29,Female,Bangalore,68,Premium,Six-Month,Net Banking,DSL,1035,64510.03,0,0,No
+CUST-0898,27,Male,Mumbai,23,Premium,Month-to-Month,Credit Card,DSL,1057,23143.72,7,0,No
+CUST-0899,34,Female,Hyderabad,55,Basic,Six-Month,Credit Card,No Internet,345,18912.17,2,0,No
+CUST-0900,43,Male,Hyderabad,51,Basic,Annual,Cash,No Internet,268,13291.91,7,0,No
+CUST-0901,59,Female,Kolkata,22,Basic,Six-Month,Net Banking,Fiber Optic,318,6060.36,1,0,No
+CUST-0902,39,Male,Hyderabad,37,Basic,Annual,Credit Card,Fiber Optic,303,10533.48,4,0,No
+CUST-0903,30,Male,Hyderabad,35,Basic,Annual,Cash,Fiber Optic,393,13727.13,7,1,Yes
+CUST-0904,38,Male,Chennai,2,Standard,Six-Month,Net Banking,No Internet,598,1073.02,6,0,No
+CUST-0905,26,Male,Pune,53,Premium,Annual,Credit Card,No Internet,987,44650.2,6,0,No
+CUST-0906,20,Female,Bangalore,20,Premium,Six-Month,Credit Card,No Internet,972,19302.42,3,0,No
+CUST-0907,61,Male,Bangalore,65,Premium,Annual,Cash,No Internet,1082,69593.93,5,0,No
+CUST-0908,26,Female,Chennai,47,Premium,Six-Month,Credit Card,No Internet,1048,43634.24,1,0,No
+CUST-0909,54,Female,Delhi,2,Basic,Six-Month,Cash,Fiber Optic,376,649.82,5,1,Yes
+CUST-0910,36,Male,Delhi,36,Premium,Six-Month,UPI,Fiber Optic,967,30525.87,7,0,No
+CUST-0911,48,Female,Jaipur,18,Basic,Annual,Net Banking,Fiber Optic,342,6025.8,6,0,No
+CUST-0912,57,Male,Jaipur,47,Premium,Annual,UPI,DSL,970,43416.73,8,0,No
+CUST-0913,61,Male,Kanpur,8,Premium,Month-to-Month,Cash,Fiber Optic,988,7729.79,4,0,No
+CUST-0914,54,Female,Delhi,29,Standard,Six-Month,Credit Card,DSL,668,17827.53,8,0,No
+CUST-0915,47,Male,Delhi,24,Premium,Month-to-Month,Net Banking,DSL,1000,21845.47,1,0,No
+CUST-0916,56,Female,Hyderabad,61,Basic,Six-Month,Net Banking,Fiber Optic,388,20670.71,7,1,Yes
+CUST-0917,31,Female,Kanpur,5,Premium,Six-Month,Credit Card,DSL,1059,5277.97,3,1,Yes
+CUST-0918,19,Female,Chennai,33,Premium,Month-to-Month,Credit Card,Fiber Optic,966,28406.03,1,1,Yes
+CUST-0919,63,Female,Kolkata,68,Basic,Annual,UPI,Fiber Optic,262,15390.64,6,0,No
+CUST-0920,37,Male,Hyderabad,45,Standard,Six-Month,Net Banking,No Internet,590,26412.96,6,0,No
+CUST-0921,62,Female,Mumbai,72,Premium,Month-to-Month,Credit Card,No Internet,1097,74440.59,5,0,No
+CUST-0922,64,Female,Mumbai,20,Standard,Month-to-Month,Net Banking,DSL,578,11199.36,6,1,Yes
+CUST-0923,64,Male,Jaipur,17,Premium,Six-Month,Cash,Fiber Optic,958,14377.17,3,0,No
+CUST-0924,52,Male,Kanpur,49,Basic,Six-Month,Debit Card,Fiber Optic,396,19273.33,5,0,No
+CUST-0925,19,Female,Chennai,65,Basic,Annual,Net Banking,No Internet,365,21639.76,5,0,No
+CUST-0926,52,Female,Lucknow,43,Basic,Month-to-Month,Net Banking,DSL,344,12965.69,2,0,No
+CUST-0927,42,Female,Kolkata,37,Premium,Annual,Credit Card,Fiber Optic,975,31148.8,0,0,No
+CUST-0928,44,Male,Jaipur,70,Basic,Annual,Net Banking,No Internet,397,26980.77,4,0,No
+CUST-0929,31,Male,Jaipur,71,Standard,Month-to-Month,Debit Card,DSL,580,37168.74,7,0,No
+CUST-0930,59,Female,Mumbai,48,Basic,Annual,UPI,DSL,316,13592.19,6,0,No
+CUST-0931,18,Female,Mumbai,2,Basic,Month-to-Month,UPI,No Internet,330,594.17,6,1,Yes
+CUST-0932,43,Male,Kanpur,51,Basic,Annual,Net Banking,Fiber Optic,348,17687.72,2,0,No
+CUST-0933,38,Male,Kolkata,30,Basic,Annual,Debit Card,No Internet,279,7907.27,6,0,No
+CUST-0934,58,Female,Lucknow,21,Standard,Month-to-Month,Credit Card,Fiber Optic,555,10671.47,2,1,Yes
+CUST-0935,63,Male,Kanpur,49,Basic,Annual,Debit Card,DSL,340,14627.2,3,0,No
+CUST-0936,52,Male,Kolkata,34,Premium,Month-to-Month,UPI,Fiber Optic,985,31618.43,1,1,Yes
+CUST-0937,56,Male,Delhi,19,Standard,Six-Month,Debit Card,Fiber Optic,568,9973.28,5,0,No
+CUST-0938,31,Female,Delhi,63,Basic,Six-Month,Credit Card,DSL,268,14884.0,6,0,No
+CUST-0939,38,Female,Bangalore,24,Standard,Month-to-Month,Debit Card,No Internet,694,15734.62,0,1,Yes
+CUST-0940,39,Female,Jaipur,70,Basic,Month-to-Month,Cash,No Internet,314,21737.94,3,0,No
+CUST-0941,52,Male,Lucknow,66,Basic,Month-to-Month,UPI,Fiber Optic,304,17143.18,2,1,Yes
+CUST-0942,64,Male,Chennai,36,Standard,Month-to-Month,Credit Card,DSL,690,23543.07,7,0,No
+CUST-0943,49,Female,Lucknow,52,Basic,Six-Month,Debit Card,Fiber Optic,320,16544.83,1,0,No
+CUST-0944,55,Female,Bangalore,27,Premium,Six-Month,Net Banking,DSL,1057,26810.95,4,0,No
+CUST-0945,57,Male,Kanpur,50,Standard,Month-to-Month,Cash,DSL,644,31706.83,1,0,No
+CUST-0946,20,Female,Kanpur,53,Standard,Annual,Cash,DSL,650,29437.21,2,0,No
+CUST-0947,45,Male,Pune,32,Basic,Month-to-Month,UPI,DSL,286,8849.32,1,1,Yes
+CUST-0948,62,Male,Pune,28,Standard,Annual,UPI,Fiber Optic,692,16662.11,4,0,No
+CUST-0949,51,Male,Delhi,72,Standard,Annual,Cash,No Internet,568,38282.43,6,0,No
+CUST-0950,45,Female,Pune,26,Basic,Month-to-Month,Net Banking,DSL,260,6750.12,6,1,Yes
+CUST-0951,46,Male,Kanpur,42,Premium,Six-Month,Debit Card,No Internet,954,35770.93,0,0,No
+CUST-0952,36,Male,Kolkata,5,Premium,Annual,Credit Card,DSL,953,4099.89,1,0,No
+CUST-0953,44,Female,Chennai,41,Standard,Six-Month,Credit Card,No Internet,629,23830.91,0,0,No
+CUST-0954,62,Female,Jaipur,16,Standard,Annual,Credit Card,Fiber Optic,606,8311.17,0,0,No
+CUST-0955,38,Female,Hyderabad,22,Basic,Month-to-Month,UPI,No Internet,250,5445.64,0,1,Yes
+CUST-0956,20,Male,Mumbai,39,Basic,Six-Month,UPI,No Internet,346,12016.23,2,0,No
+CUST-0957,55,Female,Delhi,17,Standard,Month-to-Month,Cash,DSL,663,10710.1,8,1,Yes
+CUST-0958,54,Female,Jaipur,36,Standard,Annual,Net Banking,Fiber Optic,572,18318.06,4,0,No
+CUST-0959,40,Male,Hyderabad,10,Basic,Six-Month,Credit Card,Fiber Optic,252,2395.45,7,0,No
+CUST-0960,30,Female,Delhi,44,Basic,Annual,Cash,No Internet,329,13955.92,4,0,No
+CUST-0961,59,Male,Lucknow,14,Basic,Month-to-Month,UPI,DSL,364,4994.99,8,1,Yes
+CUST-0962,43,Male,Delhi,36,Standard,Month-to-Month,UPI,No Internet,575,18052.33,1,0,No
+CUST-0963,33,Male,Jaipur,24,Standard,Month-to-Month,Net Banking,No Internet,684,15068.18,4,1,Yes
+CUST-0964,53,Male,Pune,56,Basic,Month-to-Month,Net Banking,No Internet,359,18620.1,0,1,Yes
+CUST-0965,41,Male,Mumbai,49,Premium,Six-Month,Debit Card,DSL,997,44475.96,4,0,No
+CUST-0966,49,Female,Delhi,7,Premium,Month-to-Month,Credit Card,Fiber Optic,978,5873.67,0,0,No
+CUST-0967,33,Male,Lucknow,13,Standard,Month-to-Month,Cash,No Internet,652,7702.87,1,1,Yes
+CUST-0968,62,Female,Jaipur,27,Basic,Month-to-Month,UPI,No Internet,322,8310.4,4,0,No
+CUST-0969,24,Male,Lucknow,62,Premium,Six-Month,Debit Card,Fiber Optic,1029,60749.5,2,0,No
+CUST-0970,47,Male,Mumbai,61,Standard,Six-Month,Credit Card,Fiber Optic,616,36906.72,2,0,No
+CUST-0971,18,Female,Jaipur,1,Standard,Month-to-Month,Net Banking,Fiber Optic,560,544.79,4,0,No
+CUST-0972,51,Male,Bangalore,13,Basic,Six-Month,UPI,DSL,374,4668.6,8,1,Yes
+CUST-0973,49,Female,Pune,59,Basic,Six-Month,UPI,No Internet,334,19384.91,7,1,Yes
+CUST-0974,61,Male,Bangalore,53,Basic,Annual,Debit Card,DSL,376,17031.18,6,0,No
+CUST-0975,65,Male,Hyderabad,49,Premium,Month-to-Month,UPI,No Internet,1088,52506.09,7,0,No
+CUST-0976,51,Male,Chennai,45,Standard,Six-Month,Cash,DSL,619,24969.18,0,0,No
+CUST-0977,62,Female,Kanpur,16,Standard,Six-Month,Cash,DSL,622,8623.69,0,0,No
+CUST-0978,61,Male,Jaipur,20,Premium,Six-Month,Cash,No Internet,990,17731.83,4,1,Yes
+CUST-0979,36,Male,Jaipur,6,Basic,Six-Month,Cash,Fiber Optic,262,1451.36,0,0,No
+CUST-0980,60,Male,Mumbai,33,Basic,Six-Month,UPI,No Internet,392,11296.43,1,0,No
+CUST-0981,27,Male,Kolkata,11,Standard,Month-to-Month,Credit Card,DSL,639,6236.9,6,1,Yes
+CUST-0982,24,Female,Chennai,40,Basic,Annual,Net Banking,No Internet,331,12851.5,2,0,No
+CUST-0983,30,Female,Bangalore,54,Premium,Month-to-Month,UPI,DSL,970,46859.15,7,0,No
+CUST-0984,42,Female,Delhi,18,Premium,Six-Month,UPI,No Internet,1040,17227.21,6,0,No
+CUST-0985,44,Female,Mumbai,72,Basic,Six-Month,Credit Card,Fiber Optic,326,22720.77,8,0,No
+CUST-0986,57,Female,Mumbai,51,Basic,Six-Month,Credit Card,DSL,381,17857.73,0,1,Yes
+CUST-0987,35,Male,Pune,13,Standard,Annual,Net Banking,No Internet,633,8061.52,1,0,No
+CUST-0988,61,Male,Hyderabad,67,Basic,Annual,Net Banking,Fiber Optic,306,20179.25,2,0,No
+CUST-0989,37,Male,Jaipur,26,Basic,Month-to-Month,Credit Card,Fiber Optic,279,6731.52,3,1,Yes
+CUST-0990,48,Male,Lucknow,57,Standard,Month-to-Month,Credit Card,DSL,652,34285.94,2,0,No
+CUST-0991,52,Female,Kanpur,57,Premium,Annual,Credit Card,DSL,986,53135.03,2,0,No
+CUST-0992,65,Male,Bangalore,66,Premium,Annual,Cash,Fiber Optic,1070,65116.58,4,0,No
+CUST-0993,55,Female,Pune,36,Standard,Six-Month,Credit Card,DSL,655,22920.33,2,1,Yes
+CUST-0994,47,Male,Kanpur,50,Basic,Annual,UPI,Fiber Optic,362,15500.75,5,0,No
+CUST-0995,47,Female,Chennai,2,Basic,Six-Month,Cash,No Internet,302,545.0,8,1,Yes
+CUST-0996,22,Male,Bangalore,46,Premium,Annual,Cash,DSL,1066,46941.05,2,0,No
+CUST-0997,60,Female,Kolkata,9,Premium,Six-Month,Net Banking,DSL,995,8385.51,8,0,No
+CUST-0998,51,Female,Bangalore,42,Premium,Annual,UPI,No Internet,1052,38004.23,0,0,No
+CUST-0999,28,Male,Delhi,14,Standard,Annual,Net Banking,DSL,608,8488.16,3,0,No
+CUST-1000,29,Female,Kolkata,9,Basic,Annual,UPI,Fiber Optic,258,2268.64,1,0,No
